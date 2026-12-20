@@ -1,0 +1,43 @@
+Orion Launcher v2.0.23.0 by Hotride © 2022
+D:/Orion Launcherx86
+RunUO/ServUO
+POL
+http://orionuo.online/updates/
+OK
+Map3
+(Felucca)
+(Trammel)
+Map5
+Map4
+(Tokuno)
+(Malas)
+(TerMur)
+Map0
+(Ilshenar)
+Map1
+Map2
+Blowfish (1.26.0 - 2.0.0)
+&Yes
+&No
+ENU
+RUS
+FRA
+DEU
+ESP
+KOR
+CHT
+JPN
+*.exe
+Blowfish + Twofish (2.0.3)
+D:/UO/Ultima Online_ds
+F:/UO/Ultima Online_Zero
+OA v3.0.38.0
+Word\nwrap
+ID
+&Find in Script...
+Use new equip packets (client >=7.0.74.28)
+<html><head/><body><p>Use new equip packets for faster equip.  Only for clients newer than 7.0.74.27</p></body></html>
+GAMENAME
+play.uoevolution.com
+PK
+HA

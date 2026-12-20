@@ -1,0 +1,777 @@
+Lock moving/closing the combat book gump
+Double click to maximize book gump
+Show/hide configuration
+ Normal 
+ Yell 
+ Whisper 
+ Emote 
+ Command 
+ Broadcast 
+ Party 
+ Guild 
+ Alliance 
+ Chat 
+Show full mode names
+Lock moving/closing the container gump
+Search name/property
+Resize the gridded container gump
+Switch to original container gump
+Double click to maximize container gump
+Minimize the container gump
+Switch to gridded container gump
+Backpack
+Facet:
+Current map
+Map to display
+Scale:
+4:1
+2:1
+1:1
+1:2
+1:4
+1:6
+1:10
+World map scale to display
+Follow
+Follow the character
+Character to follow on the world map
+Player
+------Party Members------
+-------Guild Members-------
+Walk to on double-click +
+Don't use
+Ctrl
+Shift
+Alt
+Modifier for fast movement on the world map by double click
+Rotate the map
+Display coordinates
+Display NESW
+Show last corpse
+Display last player's corpse
+Mark dead mobiles
+Mark dead mobiles as cross
+Borderless gump
+Show at login
+Automatically open world map gump on login
+Show markers
+Show markers on the map
+Markers name font:
+This font
+World map markets name font
+Add marker
+Edit selected marker
+Open markers dialog
+Show location
+Walk to location
+GM go to location
+Open configuration
+Close world map
+Show Sallos runes if pressed:
+Always
+Modifier for show Sallos client runes
+Recall to rune by double-click
+Recall to rune by double-click on it
+Move bar up
+Move bar down
+Remove bar
+Apply changes
+Set default hotkeys
+Apply changes and close the gump
+Clear hotkey
+Lock moving/closing the counter gump
+Resize the counter gump
+Show extended mode
+Hide extended mode
+Icons size
+Counter items font
+Use big (x3 icon width) or small statusbar icon
+Use mini view of counter gump
+Change pants color
+Walls
+Doors
+Floors
+Stairs
+Roofs
+Miscellaneous
+System Menu
+Cost
+To Category
+Window Toggle
+Lower Roof Placement Level
+Raise Roof Placement Level
+Current Roof Placement Level
+Store design in progress in a back up buffer, but do not finalize design.
+Backup
+Restore your design in progress to a design you have previously backed up.
+Restore
+Synchronize design state with server.
+Synch
+Clear all changes, returning your design in progress to a blank foundation.
+Clear
+Save existing changes and finalize design.
+Commit
+Revert your design in progress to match your currently visible, finalized design.
+Revert
+Erase
+Eyedropper Tool
+Store 1 Visibility
+Go To Story 1
+Store 2 Visibility
+Go To Story 2
+Store 3 Visibility
+Go To Story 3
+Store 4 Visibility
+Go To Story 4
+Previous Page
+Next Page
+Lock moving the gump
+Counter item type
+Game item
+Status bar
+Hits/Max Hits
+Hits %
+Mana/Max Mana
+Mana %
+Stam/Max Stam
+Stam %
+STR
+DEX
+INT
+Weight/Max Weight
+Weight %
+Armor
+Gold
+Tithing points
+Luck
+Select graphic/color from target in game
+Save counter item
+Remove counter item
+Color for minimum value
+Increase/decrease minimum value
+Color for middle value
+Increase/decrease middle value
+Color for normal value
+Select an item to obtain graphic and color...
+srt
+int
+You must choose the section of menu.
+Show on startup
+Show this gump after entering in the game world
+Lock moving/closing the journal gump
+Minimize the journal gump
+Start resizing for journal gump
+Double click to maximize journal gump
+Reset scroller position
+Options
+Show/hide system messages
+Show/hide names
+Show/hide casts
+Show/hide speech messages
+Show/hide client messages
+Show/hide party messages
+Show/hide guild messages
+Show/hide alliance messages
+Increase/decrease journal max range
+Hide out of range messages
+Lock moving/closing the menubar gump
+Global chat is not implemented.
+Default
+Default display mode (mobiles + corpses + items
+Mobiles Only
+Display only mobiles
+Items Only
+Display only items
+Mobiles + Corpses
+Display mobiles and corpses (without items)
+Items + Corpses
+Display items and corpses (without mobiles)
+Humans + Corpses
+Display only human-body mobiles and corpses (without monsters and items)
+Humans Only
+Display only human-body mobiles
+Custom
+Display customized by user
+All notoriety
+<BASEFONT color="red">No notoriety!!!</BASEFONT>
+Filter:
+See the 'Sound and Music' configuration page
+See the 'Orion' configuration page
+See the 'Language' configuration page
+See the 'Chat' configuration page
+See the 'Macro' configuration page
+See the 'Interface' configuration page
+See the 'Display' configuration page
+See the 'Reputation System' configuration page
+See the 'Miscellaneous' configuration page
+Cancel changes and close the configuration gump
+Apply changes on current page
+Set default values on current page
+Apply changes on current page and close the configuration gump
+Sound and Music
+These settings affect the sound and music you will hear while playing Ultima Online.
+Sound options
+Sound on/off
+On/off sound effects
+Sound volume
+Sound effects volume value
+Music options
+Music on/off
+On/off music
+Music volume
+Music volume value
+Play combat music
+On/off combat music in war mode
+Sound filters
+Play footstep sounds
+Fast on mount
+On/off footstep sound effects
+When riding at a gallop, the sounds of steps are fast
+Calculate footstep sounds by tile under character
+Calculation of footstep sounds depending on the tiles under the character
+Footsteps sound volume:
+My footsteps sound volume:
+Footsteps sound effects volume value
+My footsteps sound effects volume value
+Play sounds in background
+On/off sound while game is in background
+Disable Bard music
+Disable crafting sounds
+Disable Spirit speak
+Disable pack sounds
+Disable various animal sounds
+Disable various monster sounds
+Stun sounds
+Share stun in party
+Play sound when you are a stunned
+Send messages in the party chat when you stun someone
+Orion's configuration
+These settings configure the Orion UO Client.
+Display and configuration options
+debug
+fps
+profiles
+No debug
+Original client work
+FPS only
+Show only FPS and game window scaling on screen
+Debugging
+Show debugging information in game window and highlight the land/static tiles
+Open profiles gump
+Open global gumps configuration
+Open control hotkeys gump
+FPS rate:
+Use V-Sync
+Orion's FPS value
+Use vertical sync for rendering frames
+Reduce FPS when Orion window is inactive
+Reduce FPS when Orion's window is inactive
+Use scaling in game window (Ctrl + Mid mouse) (BETA!)
+Use Ctrl + Middle mouse for scaling the game window
+Animation options
+Characters animation delay (ms):
+Increase/decrease characters animation frame rate
+Standard items animation delay
+Original items animation frame rate
+Standard effects moving speed
+Use original UO client formula to determine effects moving speed
+Sallos effects moving speed
+Use Sallos client formula to determine effects moving speed
+Flying animation
+Enable gargoyles flying animation
+Draw characters shadows
+Server animation priority over walking
+Character's status in world options
+Draw character's status in game window
+For humanoids only
+Draw status in the world only for humanoids (humans, elfs, gargoyles)
+Friends
+Draw status in the world for friends
+Enemies
+Draw status in the world for enemies
+Use custom charlist for statusbars. Open editor:
+Display statusbars only for the specified list of characters.
+Open editor
+Above character (Text)
+Draw character's status (text) in the game window above characters
+Under character (Line)
+Draw character's status (line) in the game window under characters
+Always draw character's status in the game window
+HP <> MaxHP
+Draw character's status in the game window if hits is not equals max hits
+HP lower %
+Draw character's status in the game window if hits lower value
+Open select notoriety gump for select the necessary notoriety for status
+Fix statusbar update for OSI
+Fix statusbar auto update for OSI
+Mobile effects options
+Hidden characters display mode:
+Original
+Default hidden characters
+With alpha-blending, alpha:
+Hidden characters drawn with alpha-blending
+Value of alpha channel for using in hidden mode
+With spectral color
+Hidden characters drawn with spectral color
+With special spectral color
+Hidden characters drawn with special spectral color
+Change hidden characters mode only for your person
+Colorize characters by state
+Colorize poisoned or paralyzed characters in the world
+Draw aura under characters mode:
+Never
+Disable the aura under characters
+Only in war mode
+Draw aura under characters only if your person in war mode
+Always draw aura under characters
+Draw aura only if Ctrl pressed
+Draw aura under characters only if Ctrl pressed
+Open select notoriety gump for select the necessary notoriety for aura
+Draw smart last target indicator
+Draw smart last target indicator when targeting, highlighted by target type
+Draw friend indicator
+Draw friend indicator above friends (from assistant)
+Draw enemy indicator
+Draw enemy indicator above enemies (from assistant)
+Draw indicators by notoriety color
+Map/items patches options
+Change trees to stumps
+Change trees to stumps and hide leaves
+Marking cave tiles
+Marking cave tiles to grid
+Marking land tiles
+Marking land tiles to grid
+Marking tiles color
+Hide vegetation
+Hide vegetation static objects
+No fields animation
+Disable the field animation
+Change animated fields to tiles
+Replace animated fields images to tiles
+No draw roofs
+Draw items shadows
+Use max draw Z offset:
+Use custom max draw Z offset (or the current calculated one if it is less than the custom one)
+Target options
+Disable new targeting system
+Disable/enable the new target system
+Cancel new target system target on Shift+Esc only
+Select new target system object by statusbar double-click
+Highlight target by type (neutral, harmful, helpful)
+No send targets to invalid statusbars
+Don't send target on statusbar click if statusbar's owner has disappeared from the screen
+Show target range
+Display range to tile under cursor, if the cursor is in the game window
+Show spell on target
+Display mini spell icon if you have a target from the spell
+Highlight area for spell targets
+Open spells area configuration
+Configure
+Journal and text options
+Set the font for speech
+Speech font
+Change ingame speech fonts
+Change ingame speech fonts for this font
+Chat need press 'Enter' to activate it.
+Activate chat after 'Enter' pressing
+Show console entry mode under game window
+Show console entry mode under game window.
+Combine the same system messages
+Highlight game console
+Highlight player input console.
+Set the font for journal
+Journal font
+Convert journal ASCII->Unicode
+Convert ASCII journal messajes to Unicode
+Show time in journal gump
+Show time in journal gump (per message)
+Enable legible journal
+Legible messages in journal
+Save journal to file
+Save journal text to file Orion/Journal/journal_[serial].txt
+Set the font for system
+System font
+Convert system ASCII->Unicode
+Convert ASCII system messages to Unicode
+Unlock system messages gump
+Free move and resize for system messagea gump.
+Other options
+Smooth objects rendering
+New draw objects (static/game) will displaying more smoothly
+Smooth remove object's text
+Text objects will fade more smoothly
+Draw helmets on shroud in the world
+Draw helmets on shrouds in the world
+Process mouse clicks without focus
+Process all mouse clicks when Orion window is not focused
+Easy grab
+Press mouse in the game window and move it for grab first hovered statusbar/item (like <i>Sallos</i>)
+New transparent for foliage
+Use Orion tree crown transparency system
+Dont turn to combatant
+Check ping in game, timer in seconds:
+Send ping requests in game
+Delay between ping requests
+Move game window content:
+No move
+Middle + Ctrl pressed
+Middle + Shift pressed
+Middle + Alt pressed
+Right + Ctrl pressed
+Right + Shift pressed
+Right + Alt pressed
+Screenshots format:   area:
+Full screen
+Full window
+Content only
+Game window only
+Screenshot mode
+Show message
+Show 'Screenshot saved to...' message
+BMP
+Save screen shots in BMP format
+PNG
+Save screen shots in PNG format
+TIFF
+Save screen shots in TIFF format
+JPEG
+Save screen shots in JPEG format
+Set screenshots path
+Save screenshot on see death of:   max distance:
+Maximum distance to take a screenshot of death
+Self
+Automatically saves a screenshot on see death for self
+Humans
+Automatically saves a screenshot on see death of humans
+Elves
+Automatically saves a screenshot on see death of elves
+Gargoyles
+Automatically saves a screenshot on see death of gargoyles
+Others
+Automatically saves a screenshot on see death of non-humanoid characters
+Language
+The language you use when playing UO is obtained from your Operating System settings.
+Use Tool-tips
+Use the tooltips
+Delay before Tool-tip appears
+Delay before tooltip shown
+Scale Tooltip popup window
+Tooltip alpha value
+Color of Tool-tip text
+Tooltips text color
+Font for Tool-tips
+Open the selection font gump for select tooltips font
+Chat
+These settings affect the interface display for the chat system.
+Input text color
+Menu option color
+Player color in member list
+Chat text color
+Player name without speaking privileges
+Muted text color
+Channel moderator name
+Channel moderator text
+My name's color
+My text color
+System message color
+Text Output Background Color
+Text Input Background Color
+User List Background Color
+Conference List Background Color
+Command List Background Color
+Chat font
+Open the selection font gump for select chat font
+Up in macro actions list
+Down in macro actions list
+Macro Options
+Add a new macro
+Delete current macro
+Seek to previous macro
+Seek to next macro
+Keystroke
+Key for this macro
+Key
+Macro running if only shift key pressed
+Macro running if only alt key pressed
+Macro running if only ctrl key pressed
+Actions
+Interface
+These options affect your interface.
+Walking and pathfinding options
+Enable pathfinding with double-right-click
+Enable pathfinding in client
+Hold shift for enable pathfinding
+Shift + rights mouse click in game window for call pathfinding
+Your character will always run if this is checked
+Your character is always running
+Block run while hidden
+Forbids to run while the character is invisible
+Clearing the way, modifier:
+Clear the path if a blocking game object is found
+Ctrl pressed
+Shift pressed
+Alt pressed
+Keyboard modifier for clearing the way.
+Drop in backpack
+Drop blocking item in backpack/catch bag or on current player position in the world
+Auto open doors:
+Without target
+If not hidden
+Both
+Automatically open doors in front of the movement of the character.
+Smooth open doors
+Doors should open more smoothly (not all servers support this option).
+Double click for open doors
+Use double click for opening doors or native packet.
+Disable autowalking
+Disable following
+Disable following on Alt+LMC.
+Fast rotation speed (%)
+Fast rotation speed
+Block walking on multi stairs in warmode
+Blocks attempts to steps up the stairs of houses in warmode
+Auto avoid obstacles
+Auto avoid obstacles when moving the character 
+Interface options
+Hold down TAB key for combat, instead of tapping it to toggle combat mode
+Hold the tab for war mode
+Gray out of range objects
+Objects out of client's viewrane is grayed
+Hold shift for context menus
+Shift + mouse click on characters for call context menu
+Mouse scale:
+Mouse scale
+Object handles options
+Object Handles
+Use objects handles in game window (pressing Ctrl + Shift)
+Object handles display mode:
+Open custom object handles editor
+Always for friends
+Object handles will always be shown for firends
+for enemies
+Object handles will always be shown for enemies
+Open select notoriety gump for select the necessary notoriety for Object Handles
+Object handles always display
+Object handles will always be shown with this option
+Show hits on Object Handles
+Show Object Handles mode gump
+Show extra gump for change Object Hangles display mode ingame.
+Item properties options
+Display item properties icon
+Item properties display mode:
+At Icon
+Display item properties at icon
+Always Up
+Display item properties is always up
+Follow Mouse
+Display item properties following mouse
+Single Click
+Display item properties by single click
+Backpack and containers options
+Select character backpack style
+Suede
+Polar Bear
+Ghoul Skin
+Use gridded container gumps:
+Container gumps will be gridded
+All
+All container gumps will be gridded
+Player's backpack gump will be gridded
+Corpses
+Corpse gumps will be gridded
+Fixed item positions in grid
+Items will retain their positions in a grid
+Colorize gridded container cells by property
+Colorize cells of gridded containers depending on item properties
+Don't fix items position in containers
+Disable correction for items position in containers
+Loot from corpses mode:
+Double click
+Single click
+Enable large container gumps
+Show containers working rect
+Cache search requests
+Cache search requests for the search line in gridded containers/shop gumps
+Display
+These options affect your display, and adjusting some of them may improve your graphics performance.
+Display options
+Game play window size
+Fit to window size
+Fit game window size to UO window size
+Width for game window
+Height for game window
+Adjust how long speech remains on screen
+Scale for text timer
+Scale speech duration based on length
+Use timer scaling based on text lines count
+Statusbars options
+Old style maximized statusbar
+Draw your maximized statusbar gump in old-style (low info gump, for clients >= 3.0.8d)
+Original party statusbar gump
+Draw original minimized statusbar gump instead a party statusbar gump
+Use Sallos style statusbars
+Style of statusbars as in Sallos client
+Use original Sallos client statusbar gump
+Orion variant
+Use Orion modification of Sallos client statusbar gump
+Remove statusbars without objects
+Remove statusbars, whose objects have been removed
+Monsters only
+Remove statusbars, whose objects have been removed for monsters only
+Don't remove for party and friendly
+Do not remove statusbars for party members and friendly characters
+Animated hp/mp/st lines in statusbar gump
+Hits/mana/staming lines in the statusbar gump will be updated with the animation playing
+Save friendly statusbars on exit
+Save the statusbar of friendly creatures when exiting the UO
+Abbreviated gold format in statusbar
+Abbreviated gold format in statusbar (1000, 14,63k, 523,7k, 3,14M, 13,6M)
+Pull statusbars from the area
+Press mouse in the game window and move it for grab statusbars for creatures in selected area
+With condition:
+Pull statusbars from the area only if selected key pressed
+Open select notoriety gump for select the necessary notoriety for statusbars pulling from the area
+Pull from creature:
+Pull statusbars from all creatures
+Humans only
+Pull statusbars from humans only
+Ignore humans
+Pull statusbars from all but humans
+Pull to position:
+Left
+Pull statusbars near the left of the game window scope
+Right
+Pull statusbars near the right of the game window scope
+Follow mouse
+Pull statusbars under mouse cursor
+Show statusbars group for party
+Show statusbars group for friends
+Show statusbars group for enemies
+Gump options
+Lock gumps resizing +game window moving
+Always lock
+Allow to resize if keyboard modifier pressed.
+Lock gumps moving
+Enable gump's locking
+Add paperdoll slots
+Scale images in slots
+Scale images in paperdoll slots
+Offset interface windows rather than perfectly stacking them
+Any opened gumps position calculated from previous gump or opened in right top angle of screen
+Default interface windows offset x:
+Use corpse gumps offset:     x:
+Use backpack gump offset:   x:
+Automatically arrange minimized windows
+Auto arrange the gumps
+Disable the Menu Bar
+Hide/show the menubar gump
+Cast spells by one click
+Cast spells from icons by one mouse click (instead double click)
+Contact with gumps only if pressed:
+If this option is enabled, all actions with gumps will be performed only when the specified key is pressed
+Key for contact with gumps.
+Only if mouse in game window
+The selection of gumps is carried out with the 'Ctrl' key held down only if the mouse cursor is in the frame of the game window
+If targeting
+The selection of gump is carried out with an active target (without key pressed)
+Show counter gump
+Always display the counter gump
+Save gump position cache for each character
+Save gump position cache for each character at logout
+Show party invitation gump
+Show party invitation gump (with OSI 30 sec timing for answer)
+Show buffs timer
+Displays buff remaining time on the buff icons
+Separate buffs gump
+Separate buffs gump to buffs (green) and debuffs (red)
+Colors options
+Speech color
+Speech text color
+Emote color
+Emote text color
+Party message color
+Party messages text color
+Chat channel message color
+Chat channel messages text color
+Guild message color
+Guild messages text color
+Ignore guild messages
+Ignore the guild messages
+Alliance message color
+Alliance messages text color
+Ignore alliance messages
+Ignore the alliance messages
+Dark nights
+Nights is very dark
+Colored lighting
+Light sources has exude colored lights
+Reputation System
+These settings affect the reputation system, which is Ultima Online's system for controlling antisocial behavior.
+Reputation color options
+Innocent highlight color
+Innocent characters color
+Friendly guilds highlight color
+Friendly characters color
+Someone that can be attacked color
+Someone characters color
+Criminal highlight color
+Criminal characters color
+Enemy guildmembers color
+Enemy characters color
+Murderer highlight color
+Murderer characters color
+Invulnerable highlight color
+Invulnerable characters color
+Always highlight characters by notoriety:
+Always highlight characters by notoriety
+Open select notoriety gump for select the necessary notoriety for always highlight character
+Always highlight humoinds by notoriety
+Monsters
+Always highlight monsters by notoriety
+Action filters
+Query before performing criminal actions
+Query a criminal actions
+Block war on pets
+Block war on party
+Block war on friendly
+Miscellaneous options.
+Show names of approaching players
+Show names of approaching new players
+corpses
+Show names of approaching new corpses
+Use English item names
+Use English Item Names
+Use circle of transparency
+All static transparent
+All static tiles (map/multi) must be transparent
+Use light draw mode for circle of transparency
+Set radius of transparency circle
+Value for circle of transparency
+Inform me when my skills improve this much (in tenths)
+Skills increase/decrease information
+Inform me of increases in strength, dexterity, and intelligence.
+Stats increase/decrease information
+Display all public houses contents
+Cache this many houses on client
+Cache size for custom houses
+Block dismount in war mode
+Open new corpses in range during combat
+Lock moving/closing the paperdoll gump
+No one has invited you to be in a party.
+You are not in a party.
+Profile name
+This is current used profile
+Use this profile
+Cancel changes
+Remove this profile
+New profile
+Create new blank profile
+Dupe from sel.
+Dupe profile based on selected profile settings
+Save current
+Save current profile
+Import from old
+Import profile from old-style (UO Desktop) profile folder
+Profile imported!
+No Data
+Lock moving/closing the property gump

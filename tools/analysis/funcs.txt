@@ -1,0 +1,44 @@
+0x004269C0 name=?setupUi@Ui_CustomInGameStatusDialog@@QAEXPAVQDialog@@@Z func=0x00426760 ?setupUi@Ui_CustomInGameStatusDialog@@QAEXPAVQDialog@@@Z
+   +0 call    ds:__imp_?setObjectName@QObject@@QAEXABVQString@@@Z; QObject::setObjectName(QString const &)
+   +1 call    ds:__imp_?setObjectName@QObject@@QAEXABVQString@@@Z; QObject::setObjectName(QString const &)
+   +2 call    ds:__imp_?setObjectName@QObject@@QAEXABVQString@@@Z; QObject::setObjectName(QString const &)
+0x0044F260 name=?Draw@CGUIWorldMapMobile@@UAEXAB_N@Z func=0x0044EE50 ?Draw@CGUIWorldMapMobile@@UAEXAB_N@Z
+   +0 mov     this, ?g_Renderer@@3PAVCRenderer@@A; CRenderer * g_Renderer
+   +1 mov     this, ?g_Renderer@@3PAVCRenderer@@A; CRenderer * g_Renderer
+   +2 push    edx
+0x0044EF90 name=?Draw@CGUIWorldMapMobile@@UAEXAB_N@Z func=0x0044EE50 ?Draw@CGUIWorldMapMobile@@UAEXAB_N@Z
+   +0 jnz     short loc_44EFAA
+   +1 push    offset ?g_WorldMapSettings@@3VCWorldMapSettings@@A.m_PartyColor; CWorldMapSettings g_WorldMapSettings ...
+   +2 push    offset ?g_WorldMapSettings@@3VCWorldMapSettings@@A.m_PartyColor; CWorldMapSettings g_WorldMapSettings ...
+0x0044E3B0 name=??0CGUIWorldMap@@QAE@PAVCTexture@@HHHH@Z func=0x0044E340 ??0CGUIWorldMap@@QAE@PAVCTexture@@HHHH@Z
+   +0 mov     dword ptr [esi+8Ah], 0
+   +1 mov     dword ptr [esi+8Ah], 0
+   +2 mov     dword ptr [esi+8Ah], 0
+0x0044EB00 name=?Draw@CGUIWorldMapMarker@@UAEXAB_N@Z func=0x0044EA00 ?Draw@CGUIWorldMapMarker@@UAEXAB_N@Z
+   +0 lea     edx, [esp+34h+var_C]
+   +1 lea     edx, [esp+34h+var_C]
+   +2 lea     edx, [esp+34h+var_C]
+0x004405D0 name=??0CGUIComboboxText@@QAE@ABGABEABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@ABHABW4TEXT_ALIGN_TYPE@Orion@@0@Z func=0x00440550 ??0CGUIComboboxText@@QAE@ABGABEABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@ABHABW4TEXT_ALIGN_TYPE@Orion@@0@Z
+   +0 mov     byte ptr [ebp+color+3], 1Eh
+   +1 mov     byte ptr [ebp+color+3], 1Eh
+   +2 call    ?CreateTextureW@CGUIText@@QAEXABEABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0ABHABW4TEXT_ALIGN_TYPE@Orion@@ABG@Z; CGUIText::CreateTextureW(uchar const &,std::wstring const &,uchar const &,int const &,Orion::TEXT_ALIGN_TYPE const &,ushort const &)
+0x0044F260 name=?Draw@CGUIWorldMapMobile@@UAEXAB_N@Z func=0x0044EE50 ?Draw@CGUIWorldMapMobile@@UAEXAB_N@Z
+   +0 mov     this, ?g_Renderer@@3PAVCRenderer@@A; CRenderer * g_Renderer
+   +1 mov     this, ?g_Renderer@@3PAVCRenderer@@A; CRenderer * g_Renderer
+   +2 push    edx
+0x0044D370 name=?CreateTextureW@CGUIText@@QAEXABEABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0ABHABW4TEXT_ALIGN_TYPE@Orion@@ABG@Z func=0x0044D350 ?CreateTextureW@CGUIText@@QAEXABEABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0ABHABW4TEXT_ALIGN_TYPE@Orion@@ABG@Z
+   +0 mov     [edi+71h], this
+   +1 mov     ebp, [esp+14h+flags]
+   +2 mov     ebp, [esp+14h+flags]
+0x0044D350 name=?CreateTextureW@CGUIText@@QAEXABEABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0ABHABW4TEXT_ALIGN_TYPE@Orion@@ABG@Z func=0x0044D350 ?CreateTextureW@CGUIText@@QAEXABEABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0ABHABW4TEXT_ALIGN_TYPE@Orion@@ABG@Z
+   +0 push    this
+   +1 push    ebx
+   +2 push    ebp
+0x004A6ADD name=?DrawPage2@CGumpOptions@@AAEXXZ func=0x004A6570 ?DrawPage2@CGumpOptions@@AAEXXZ
+   +0 xor     eax, eax
+   +1 mov     [ebp+0BD4h+var_BF4], esi
+   +2 mov     [ebp+0BD4h+var_BF4], esi
+0x004A6AE9 name=?DrawPage2@CGumpOptions@@AAEXXZ func=0x004A6570 ?DrawPage2@CGumpOptions@@AAEXXZ
+   +0 lea     this, [ebp+0BD4h+text]; this
+   +1 lea     this, [ebp+0BD4h+text]; this
+   +2 lea     this, [ebp+0BD4h+text]; this

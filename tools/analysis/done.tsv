@@ -1,0 +1,1055 @@
+Sphere	Sphere
+Key 3:	按键 3:
+Key 2:	按键 2:
+Key 1:	按键 1:
+Seed:	种子:
+Encryption key 1	加密密钥 1
+Encryption key 2	加密密钥 2
+Encryption key 3	加密密钥 3
+Options	选项
+seconds	秒
+Wait target delay (ms):	等待目标延迟（毫秒）：
+Use objects distance:	使用物体距离：
+Object search distance:	物体搜索距离：
+Move items delay (ms):	移动物品延迟（毫秒）：
+Keep corpse timer (ms):	保留尸体计时（毫秒）：
+Open corpses distance:	打开尸体距离：
+Max journal lines:	日志最大行数：
+Auto open corpses:	自动打开尸体：
+Use items delay (ms):	使用物品延迟（毫秒）：
+Sys print color:	系统打印颜色：
+Title Bar Data	标题栏数据
+Text color:	文字颜色：
+Background color:	背景颜色：
+Graphic:	图形：
+Color:	颜色：
+Type:	类型：
+Text:	文本：
+Minimum:	最小值：
+Middle:	中间值：
+Normal:	正常值：
+Title Data	标题数据
+Find Lists	查找列表
+List Contents	列表内容
+Ignore list:	忽略列表：
+Selected ignore list content:	选中的忽略列表内容：
+1 line - 1 tag, case sensetive	1 行 - 1 个标签，区分大小写
+Command prefix:	命令前缀：
+Hotkey:	快捷键：
+Macros	宏
+Macro Actions	宏动作
+Count:	计数：
+Line index:	行索引：
+Replace:	替换：
+MousePos: Ctrl+Q for snap	鼠标位置：Ctrl+Q 吸附
+Search	搜索
+Set Items	设置物品
+Equipment Sets	装备套装
+Players to auto-decline	自动拒绝的玩家
+Players to auto-accept	自动接受的玩家
+Fail-to-open timeout (sec):	打开失败超时（秒）：
+Shop delay for 1 stack in list (ms):	列表中每堆叠的商店延迟（毫秒）：
+Max shop stacks (0 - unlimited):	最大商店堆叠数（0 - 无限）：
+Max total sell price (0 - unlimited):	最大总售价（0 - 无限）：
+Shop Lists	商店列表
+Organizers	整理器
+To:	到：
+From:	从：
+Autoloots:	自动拾取：
+Scavengers	拾荒者
+Int:	智力：
+Statsum:	属性总和：
+Skillsum:	技能总和：
+Str:	力量：
+Stats info:	属性信息：
+Set all skills:	设置所有技能：
+Dex:	敏捷：
+Speech list:	语音列表：
+Text replace list:	文本替换列表：
+Sound list:	声音列表：
+Blind zones list:	盲区列表：
+Vendor list:	供应商列表：
+My list:	我的列表：
+OA Commands	OA 命令
+Assistant Messages	助手消息
+Show change target alerts	显示切换目标提醒
+Block system prints	阻止系统打印
+Block char prints	阻止角色打印
+Show all	显示全部
+Show new target name	显示新目标名称
+Profiles	配置文件
+New	新建
+Save	保存
+Rename	重命名
+Copy	复制
+Delete	删除
+House control	房屋控制
+Animal and vendor control	动物和供应商控制
+Ship control	船只控制
+Open Map	打开地图
+Auto reconnect after	自动重连（秒后）
+Orion Theme	Orion 主题
+Fusion	融合
+Options 1	选项 1
+Options 2	选项 2
+Display	显示
+Lists	列表
+Hotkeys	快捷键
+Scripts	脚本
+Agents	代理
+Skills	技能
+Filters	过滤器
+Characters to display status:\n(Double-click for rename)	显示状态栏的角色：\n（双击重命名）
+Map example:	地图示例：
+Properties:	属性：
+Property search priority - the position of the property in the list.\nThe container cell with the item is highlighted with the first property color found.\nCase-insensitive, you can specify part of the property name.\nMin value temporarily unused. Checking only if the property exists	属性搜索优先级 - 属性在列表中的位置。\n含该物品的容器单元格会以找到的第一个属性颜色高亮。\n不区分大小写，可指定属性名称的一部分。\n最小值暂未使用，仅检查属性是否存在。
+Auto-open nearby corpses	自动打开附近尸体
+Count the steps taken while hidden/stealthing	统计隐身/潜行时走过的步数
+Check this to keep light levels at maximum. No need to cast Night Sight	勾选此项可保持亮度为最大，无需施放夜视术
+<html><head/><body><p>Filter out certain sounds.</p><p>Go to the Filters tab to edit the Sounds filter list.</p></body></html>	<html><head/><body><p>过滤特定声音。</p><p>前往“过滤器”选项卡编辑声音过滤列表。</p></body></html>
+Disable weather effects when checked	勾选时禁用天气效果
+Disable Seasons when checked	勾选时禁用季节效果
+Remove black screen after death (stay colorized)	移除死亡后的黑屏（保持彩色）
+Disable the confirmation pop-up on death/revive	禁用死亡/复活时的确认弹窗
+Enable tracker (quest arrow to last player's corpse)	启用追踪器（任务箭头指向最近玩家的尸体）
+Orion Assistant window will stay on top	Orion 助手窗口将保持在顶层
+Fast rotation when the character changes direction	角色改变方向时快速旋转
+Search sub-containers (For example: Bags within your backpack or bankbox)	搜索子容器（例如：背包或银行箱中的袋子）
+Automatically run function 'Autostart' after login	登录后自动运行“自动启动”功能
+Ignore stamina check for walking through characters	穿过角色行走时忽略耐力检查
+Minimize Orion window to tray	将 Orion 窗口最小化到托盘
+Save all sounds in the journal	在日志中保存所有声音
+Save all animations in the journal	在日志中保存所有动画
+Save all effects in the journal	在日志中保存所有特效
+<html><head/><body><p>Enable speech filter.</p><p>Go to the Filters tab to edit the Speech filter list.</p></body></html>	<html><head/><body><p>启用语音过滤。</p><p>前往“过滤器”选项卡编辑语音过滤列表。</p></body></html>
+<html><head/><body><p>Enable text replacement.</p><p>Go to the Filters tab to edit the Text replacement filter list.</p></body></html>	<html><head/><body><p>启用文本替换。</p><p>前往“过滤器”选项卡编辑文本替换过滤列表。</p></body></html>
+Use object inspector window instead of the text window	使用物体检查器窗口代替文本窗口
+Turn-off gray screen during death	关闭死亡时的灰屏
+Turn-off garbage collector for game objects by distance	关闭按距离对游戏物体的垃圾回收
+Save all system prints in the journal	在日志中保存所有系统打印
+Go to the Filters tab to edit Blind Zones	前往“过滤器”选项卡编辑盲区
+Save all damage in the journal	在日志中保存所有伤害
+Save all global chat in the journal	在日志中保存所有全局聊天
+Change the Orion color scheme	更改 Orion 配色方案
+windowsvista	windowsvista
+Windows	Windows
+Dark	深色
+Block all internal and script character prints	阻止所有内部和脚本角色打印
+Block all internal and script prints	阻止所有内部和脚本打印
+Display notifications when changing targets by hotkeys	快捷键切换目标时显示通知
+Open animal and verdor control dialog	打开动物和供应商控制对话框
+Open house control dialog	打开房屋控制对话框
+Show all available OA in-game commands	显示所有可用的 OA 游戏内命令
+Open ship control dialog	打开船只控制对话框
+Open internal map	打开内部地图
+Remove current assistant profile	移除当前助手配置文件
+Rename current assistant profile	重命名当前助手配置文件
+Copy current assistant profile	复制当前助手配置文件
+Save current assistant profile	保存当前助手配置文件
+Create new assistant profile	新建助手配置文件
+Assistant profiles list	助手配置文件列表
+Open/loot only evil corpses	仅打开/拾取邪恶尸体
+Smart last target	智能最后目标
+Recount Containers w/ find list:	用查找列表重新统计容器：
+Always	总是
+Max target distance:	最大目标距离：
+Show character status	显示角色状态
+Match Name in Fullname\n(restart requried)	全名中匹配名称\n（需重启）
+Use new targeting packets for hotkeys (spells/skills)	对快捷键（法术/技能）使用新的目标数据包
+Font color:	字体颜色：
+Other chat\nfont color:	其他聊天\n字体颜色：
+Light level: 0	亮度级别：0
+Assistant windows opacity:	助手窗口透明度：
+Stealth steps counter	潜行步数计数器
+Overhead notification	头顶通知
+Count turns	统计转身次数
+Overhead message text for remaining steps	剩余步数的头顶消息文本
+Add command	添加命令
+Set title from group	从分组设置标题
+Title Bar Style	标题栏样式
+Colored graphical	彩色图形
+Show stats in title	在标题中显示状态
+Use notoriety color in title	在标题中使用声望颜色
+Highlight reagents	高亮法术材料
+Big font	大字体
+Double images	双倍图像
+Alias Editor	别名编辑器
+Group Editor	分组编辑器
+Configuration	配置
+<html><head/><body><p><span style=" font-size:10pt;">List of aliases used in the Configuration tab.</span></p></body></html>	<html><head/><body><p><span style=" font-size:10pt;">“配置”选项卡中使用的别名列表。</span></p></body></html>
+Disabled	禁用
+Text	文本
+Colored text	彩色文字
+<html><head/><body><p>Insert a built-in command.</p></body></html>	<html><head/><body><p>插入内置命令。</p></body></html>
+<html><head/><body><p>Load title data for display from the group.</p></body></html>	<html><head/><body><p>从分组加载标题数据以显示。</p></body></html>
+<html><head/><body><p>Use big font for text in the title.</p></body></html>	<html><head/><body><p>标题中的文字使用大字体。</p></body></html>
+<html><head/><body><p>Highlight spell reagents after casting.</p></body></html>	<html><head/><body><p>施法后高亮法术材料。</p></body></html>
+<html><head/><body><p>Non-item text color in the title.</p></body></html>	<html><head/><body><p>标题中非物品文字的颜色。</p></body></html>
+<html><head/><body><p>Title background color.</p><p>When value is rgb(0,0,0) this field is not used</p></body></html>	<html><head/><body><p>标题背景色。</p><p>当值为 rgb(0,0,0) 时不使用此字段</p></body></html>
+<html><head/><body><p>Show hits/mana/stam in the title.</p></body></html>	<html><head/><body><p>在标题中显示生命/魔力/体力。</p></body></html>
+<html><head/><body><p>Use your current notoriety color on the title-bar name</p></body></html>	<html><head/><body><p>在标题栏名称上使用你当前的声望颜色。</p></body></html>
+<html><head/><body><p>Client title draw mode.</p></body></html>	<html><head/><body><p>客户端标题绘制模式。</p></body></html>
+Animal and Vendor Control	动物和供应商控制
+Animals:	动物：
+Come	过来
+Go	过去
+Follow	跟随
+Stay	停留
+Guard	守卫
+Stop	停止
+Transfer	转移
+Release	释放
+Attack	攻击
+Drop	放下
+Give	给予
+Kill	杀死
+Vendors:	供应商：
+Buy	购买
+Bye	再见
+Stock	库存
+Sell	出售
+Hire	雇佣
+Price	价格
+Status	状态
+Stay on top	保持在顶层
+House Control	房屋控制
+Lock down	锁定
+Secure	固定
+Ban	禁止
+Trash	垃圾桶
+Remove	移除
+Strongbox	保险箱
+I wish to lock this down	我想要锁定此物
+I wish to release this	我想要释放此物
+I wish to secure this	我想要固定此物
+I wish to place a strongbox	我想要放置保险箱
+I wish to place a trash barrel	我想要放置垃圾桶
+Remove thyself	移除自己
+I ban thee	我禁止你
+Ship Control	船只控制
+Anchors	锚
+Raise	升高
+Turning	转向
+Moving	移动
+Normal	正常
+Forward Left	前左
+Forward	前进
+Forward Right	前右
+Left	左
+Right	右
+Backward Left	后左
+Backward	后退
+Backward Right	后右
+Drop Anchor	抛锚
+Raise Anchor	起锚
+Turn Around	掉头
+Turn Left	左转
+Turn Right	右转
+Text Dialog	文本对话框
+Max distance to search for objects on the ground	搜索地面物体的最大距离
+Max distance to open corpses	打开尸体的最大距离
+Max delay to wait for a target to open	等待目标打开的最大延迟
+Use items queue delay	使用物品队列延迟
+Auto-open corpses mode	自动打开尸体模式
+<html><head/><body><p>Open only <span style=" color:#878787;">crimina</span>l/<span style=" color:#767676;">gray</span>/<span style=" color:#ff5500;">enemy</span>/<span style=" color:#ff0000;">murderer</span> corpses.</p><p>Works only for corpses, whose death the player saw.</p></body></html>	<html><head/><body><p>仅打开 <span style=" color:#878787;">罪犯</span>/<span style=" color:#767676;">灰色</span>/<span style=" color:#ff5500;">敌人</span>/<span style=" color:#ff0000;">杀人者</span> 的尸体。</p><p>仅对玩家亲眼看到死亡的尸体有效。</p></body></html>
+Max distance for targeting objects in the world	在世界中选择目标物体的最大距离
+Delay for moving items	移动物品的延迟
+How long to keep corpses in Orion's memory	尸体在 Orion 内存中保留的时间
+Tile distance for using items on the ground	使用地面物品的地砖距离
+Enable auto recounting for containers	启用容器自动重新统计
+Auto recount containers graphics	自动重新统计容器图形
+Use the required occurrence of the name (which comes in the package) to calculate the full name.	使用名称的指定出现次数（来自数据包）计算全名。
+The number of journal lines to keep in Orion's memory	Orion 内存中保留的日志行数
+Enable smart last targeting.	启用智能最后目标。
+Player's font color	玩家字体颜色
+Replace player's chat font color	替换玩家的聊天字体颜色
+Replace other characters font color	替换其他角色的字体颜色
+Other characters font color	其他角色字体颜色
+Game light level	游戏亮度级别
+Assistant window opacity	助手窗口不透明度
+Select prints color	选择打印颜色
+Select other characters font color	选择其他角色字体颜色
+Select player's font color	选择玩家字体颜色
+Overhead notification for stealth steps, instead of system messages	潜行步数的头顶通知（替代系统消息）
+Count turns during stealth steps	潜行时统计转身次数
+Message for detect	侦测消息
+Move to overhead remaining steps in stealth message	将潜行剩余步数消息移到头顶
+System messages color	系统消息颜色
+Properties	属性
+Player name	玩家名称
+Value	数值
+Colors	颜色
+Background	背景
+Use background	使用背景
+Calculate colors\nin percents	按百分比\n计算颜色
+<html><head/><body><p>Display item type.</p><p>Used to select the calculation type and display the item in the client title.</p></body></html>	<html><head/><body><p>显示物品类型。</p><p>用于选择计算类型并在客户端标题中显示物品。</p></body></html>
+<html><head/><body><p>Text for display item in the client title.</p></body></html>	<html><head/><body><p>在客户端标题中显示物品的文字。</p></body></html>
+<html><head/><body><p>Display item graphic.</p></body></html>	<html><head/><body><p>显示物品图形。</p></body></html>
+<html><head/><body><p>Display item color.</p></body></html>	<html><head/><body><p>显示物品颜色。</p></body></html>
+<html><head/><body><p>Use backgraound for the item.</p></body></html>	<html><head/><body><p>对物品使用背景。</p></body></html>
+<html><head/><body><p>Colors will be calculated based on the percentage of item values.</p></body></html>	<html><head/><body><p>颜色将基于物品数值的百分比计算。</p></body></html>
+<html><head/><body><p>Normal state color.</p></body></html>	<html><head/><body><p>正常状态颜色。</p></body></html>
+<html><head/><body><p>Value to change state to 'middle'.</p></body></html>	<html><head/><body><p>切换到“中间”状态的数值。</p></body></html>
+<html><head/><body><p>Value to change state to 'minimum'.</p></body></html>	<html><head/><body><p>切换到“最小值”状态的数值。</p></body></html>
+Server name	服务器名称
+Statusbar small	小状态栏
+Statusbar large	大状态栏
+Hitpoints	生命值
+Max hitpoints	最大生命值
+Hitpoints / [Max hitpoints]	生命值 / [最大生命值]
+Mana	魔力
+Max mana	最大魔力
+Mana / [Max mana]	魔力 / [最大魔力]
+Stamina	体力
+Max stamina	最大体力
+Stamina / [Max stamina]	体力 / [最大体力]
+Strength	力量
+Intelligence	智力
+Dexterity	敏捷
+Weight	重量
+Max weight	最大重量
+Weight / [Max weight]	重量 / [最大重量]
+Armor rating	护甲值
+Gold	金币
+Followers	追随者
+Max followers	最大追随者
+Tithing points	奉献点数
+Luck	幸运
+Fire resistance	抗火性
+Cold resistance	抗寒性
+Poison resistance	抗毒性
+Energy resistance	抗能量性
+Max physical resistance	最大物理抗性
+Max fire resistance	最大抗火性
+Max cold resistance	最大抗寒性
+Max poison resistance	最大抗毒性
+Max energy resistance	最大抗能量性
+Min damage	最小伤害
+Max damage	最大伤害
+Defence chance	防御几率
+Max defence chance	最大防御几率
+Attack chance	攻击几率
+Weapon speed	武器速度
+Weapon damage	武器伤害
+Lower reagents cost	降低材料消耗
+Spell damage	法术伤害
+Cast recovery	施法恢复
+Cast speed	施法速度
+Lower mana cost	降低魔力消耗
+Facet	位面
+Any item counter	任意物品计数器
+Edit	编辑
+Objects	物体
+Find	查找
+Ignore	忽略
+Friends	好友
+Enemies	敌人
+Types	类型
+<html><head/><body><p>List of type aliases.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>类型别名列表。</p><p>双击编辑所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Create new type alias.</p></body></html>	<html><head/><body><p>新建类型别名。</p></body></html>
+<html><head/><body><p>Edit selected type alias.</p></body></html>	<html><head/><body><p>编辑所选类型别名。</p></body></html>
+<html><head/><body><p>Remove selected type alias.</p></body></html>	<html><head/><body><p>删除所选类型别名。</p></body></html>
+Set as dress bag	设为换装袋
+Unset dress bag	取消换装袋
+Set as catch bag	设为收集袋
+Unset catch bag	取消收集袋
+<html><head/><body><p>List of object aliases.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>物体别名列表。</p><p>双击编辑所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Create new object alias.</p></body></html>	<html><head/><body><p>新建物体别名。</p></body></html>
+<html><head/><body><p>Edit selected object alias.</p></body></html>	<html><head/><body><p>编辑所选物体别名。</p></body></html>
+<html><head/><body><p>Remove selected object alias.</p></body></html>	<html><head/><body><p>删除所选物体别名。</p></body></html>
+<html><head/><body><p>Set selected object alias as dress bag.</p></body></html>	<html><head/><body><p>将所选物体别名设为换装袋。</p></body></html>
+<html><head/><body><p>Set selected object alias as catch bag.</p></body></html>	<html><head/><body><p>将所选物体别名设为收集袋。</p></body></html>
+Dress bag from target	从目标设置换装袋
+<html><head/><body><p>Catch bag from target</p></body></html>	<html><head/><body><p>从目标设置收集袋。</p></body></html>
+<html><head/><body><p>Reset a dress bag.</p></body></html>	<html><head/><body><p>重置换装袋。</p></body></html>
+<html><head/><body><p>Reset a catch bag.</p></body></html>	<html><head/><body><p>重置收集袋。</p></body></html>
+Edit properties	编辑属性
+<html><head/><body><p>Find lists.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>查找列表。</p><p>双击重命名所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>List of find items.</p><p>Double click to edit selected item.</p><p>Double click+CTRL to edit properties for selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>查找物品列表。</p><p>双击编辑所选项目。</p><p>双击+CTRL 编辑所选项目的属性。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Create new find list.</p></body></html>	<html><head/><body><p>新建查找列表。</p></body></html>
+<html><head/><body><p>Rename selected find list.</p></body></html>	<html><head/><body><p>重命名所选查找列表。</p></body></html>
+<html><head/><body><p>Copy selected find list.</p></body></html>	<html><head/><body><p>复制所选查找列表。</p></body></html>
+<html><head/><body><p>Remove selected find list.</p></body></html>	<html><head/><body><p>删除所选查找列表。</p></body></html>
+<html><head/><body><p>Create new find item.</p></body></html>	<html><head/><body><p>新建查找物品。</p></body></html>
+<html><head/><body><p>Edit selected find item.</p></body></html>	<html><head/><body><p>编辑所选查找物品。</p></body></html>
+<html><head/><body><p>Remove selected find item.</p></body></html>	<html><head/><body><p>删除所选查找物品。</p></body></html>
+<html><head/><body><p>Edit properties for selected find item.</p></body></html>	<html><head/><body><p>编辑所选查找物品的属性。</p></body></html>
+Edit item property for: 0x0EED : 0x0000 //GOLD	编辑物品属性：0x0EED : 0x0000 //金币
+Property name	属性名称
+Min value	最小值
+Max value	最大值
+Add	添加
+Edit list of available properties	编辑可用属性列表
+<html><head/><body><p>Properties list.</p></body></html>	<html><head/><body><p>属性列表。</p></body></html>
+<html><head/><body><p>Add new property.</p></body></html>	<html><head/><body><p>添加新属性。</p></body></html>
+<html><head/><body><p>Open dialog of saved properties for search.</p></body></html>	<html><head/><body><p>打开已保存属性的搜索对话框。</p></body></html>
+Ignored properties list for PropertiesCount\n(double-click for edit)	PropertiesCount 忽略的属性列表\n（双击编辑）
+Properties list (double-click for edit):	属性列表（双击编辑）：
+Properties dialog	属性对话框
+<html><head/><body><p>Remove selected property.</p></body></html>	<html><head/><body><p>删除所选属性。</p></body></html>
+PropertiesCount	PropertiesCount
+Balanced	平衡
+Cold Resist	抗寒
+Damage Increase	伤害增加
+Defense Chance Increase	防御几率增加
+Dexterity Bonus	敏捷加成
+Energy Resist	抗能量
+Faster Cast Recovery	施法恢复加快
+Enhance Potion	药水强化
+Energy Damage	能量伤害
+Poison Damage	毒性伤害
+Fire Damage	火焰伤害
+Cold Damage	寒冷伤害
+Physical Damage	物理伤害
+Faster Casting	快速施法
+Gold Increase	金币增加
+Fire Resist	抗火
+Hit Chance Increase	命中几率增加
+Hit Energy Area	命中能量区域
+Hit Dispel	命中驱散
+Hit Cold Area	命中寒冷区域
+Hit Fire Area	命中火焰区域
+Hit Fireball	命中火球
+Hit Life Leech	命中生命吸取
+Hit Point Increase	命中点数增加
+Hit Point Regeneration	命中点数恢复
+Hit Stamina Leech	命中耐力吸取
+Hit Poison Area	命中毒性区域
+Hit Physical Area	命中物理区域
+Hit Mana Leech	命中魔力吸取
+Hit Magic Arrow	命中魔法箭
+Hit Lower Defense	降低防御
+Hit Lower Attack	降低攻击
+Hit Lightning	命中闪电
+Hit Harm	命中伤害
+Intelligence Bonus	智力加成
+Lower Mana Cost	降低魔力消耗
+Lower Reagent Cost	降低材料消耗
+Lower Requirements	降低需求
+Mana Increase	魔力增加
+Mana Regeneration	魔力恢复
+Physical Resist	抗物理
+Poison Resist	抗毒
+Night Sight	夜视
+Spell Channeling	法术引导
+Spell Damage Increase	法术伤害增加
+Splintering Weapon	碎裂武器
+Stamina Increase	耐力增加
+Stamina Regeneration	耐力恢复
+Swing Speed Increase	挥速增加
+Velocity	速度
+Self Repair	自我修复
+Reflect Physical Damage	反射物理伤害
+Mage Armor	法师护甲
+Strength Bonus	力量加成
+Water Elemental Slayer	水元素克星
+Troll Slayer	巨魔克星
+Undead Slayer	亡灵克星
+Terathan Slayer	泰兰克鲁斯克星
+Spider Slayer	蜘蛛克星
+Snow Elemental Slayer	雪元素克星
+Snake Slayer	蛇克星
+Scorpion Slayer	蝎子克星
+Reptile Slayer	爬行动物克星
+Repond Slayer	雷蓬德克星
+Poison Elemental Slayer	毒元素克星
+Orc Slayer	兽人克星
+Ophidian Slayer	蛇人克星
+Ogre Slayer	食人魔克星
+Lizardman Slayer	蜥蜴人克星
+Gargoyle Slayer	石像鬼克星
+Fire Elemental Slayer	火元素克星
+Elemental Slayer	元素克星
+Earth Elemental Slayer	土元素克星
+Dragon Slayer	龙克星
+Demon Slayer	恶魔克星
+Blood Elemental Slayer	血元素克星
+Arachnid Slayer	蜘蛛类克星
+Air Elemental Slayer	气元素克星
+Magic Arrow Charges	魔法箭充能
+Lightning Charges	闪电充能
+Healing Charges	治疗充能
+Harm Charges	伤害充能
+Greater Healing Charges	强效治疗充能
+Fireball Charges	火球充能
+Minor Magic Item	次要魔法物品
+Lesser Magic Item	低级魔法物品
+Greater Magic Item	高级魔法物品
+Major Magic Item	主要魔法物品
+Lesser Artifact	次级神器
+Greater Artifact	高级神器
+Major Artifact	主要神器
+Legendary Artifact	传说神器
+Serial	序列号
+Price:	价格：
+Comment:	注释：
+Edit find item	编辑查找物品
+Select by target	通过目标选择
+Comment for this element	此元素的注释
+<html><head/><body><p>Object graphic.</p><p>If -1 or 0xFFFF is specified, the graphic is ignored.</p></body></html>	<html><head/><body><p>物体图形。</p><p>若指定 -1 或 0xFFFF，则忽略图形。</p></body></html>
+<html><head/><body><p>Object color.</p><p>If -1 or 0xFFFF is specified, the color is ignored.</p></body></html>	<html><head/><body><p>物体颜色。</p><p>若指定 -1 或 0xFFFF，则忽略颜色。</p></body></html>
+Count of items to move in Organizer.\n\n0 - all items.	整理器中要移动的物品数量。\n\n0 - 所有物品。
+Select object for auto complete fields	选择物体以自动填充字段
+<html><head/><body><p>Accept changes.</p></body></html>	<html><head/><body><p>接受更改。</p></body></html>
+<html><head/><body><p>Cancel changes.</p></body></html>	<html><head/><body><p>取消更改。</p></body></html>
+<html><head/><body><p>List of ignore lists.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>忽略列表列表。</p><p>双击重命名所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>List of ignore items.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>忽略物品列表。</p><p>双击编辑所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Copy selected ignore list.</p></body></html>	<html><head/><body><p>复制所选忽略列表。</p></body></html>
+<html><head/><body><p>Create new ignore list.</p></body></html>	<html><head/><body><p>新建忽略列表。</p></body></html>
+<html><head/><body><p>Rename selected ignore list.</p></body></html>	<html><head/><body><p>重命名所选忽略列表。</p></body></html>
+<html><head/><body><p>Remove selected ignore list.</p></body></html>	<html><head/><body><p>删除所选忽略列表。</p></body></html>
+<html><head/><body><p>Create new ignore item.</p></body></html>	<html><head/><body><p>新建忽略物品。</p></body></html>
+<html><head/><body><p>Edit selected ignore item.</p></body></html>	<html><head/><body><p>编辑所选忽略物品。</p></body></html>
+<html><head/><body><p>Remove selected ignore item.</p></body></html>	<html><head/><body><p>删除所选忽略物品。</p></body></html>
+Feel party members as friends	把队伍成员视为好友
+Feel friendly (green) mobiles as friends	把友好（绿色）角色视为好友
+Feel guild tags as friends	把公会标签视为好友
+Move to\nenemies	移动到\n敌人
+Uncheck all	取消全选
+Check all	全选
+<html><head/><body><p>List of friends.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>好友列表。</p><p>双击编辑所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Check all friends in the list.</p></body></html>	<html><head/><body><p>选中列表中的所有好友。</p></body></html>
+<html><head/><body><p>Uncheck all friends in the list.</p></body></html>	<html><head/><body><p>取消选中列表中的所有好友。</p></body></html>
+<html><head/><body><p>Add new friend.</p></body></html>	<html><head/><body><p>添加新好友。</p></body></html>
+<html><head/><body><p>Edit selected friend.</p></body></html>	<html><head/><body><p>编辑所选好友。</p></body></html>
+<html><head/><body><p>Remove selected friend.</p></body></html>	<html><head/><body><p>删除所选好友。</p></body></html>
+<html><head/><body><p>Guild tags, one tag - one line.</p></body></html>	<html><head/><body><p>公会标签，一行一个标签。</p></body></html>
+<html><head/><body><p>Feel specified guild tags as friends.</p></body></html>	<html><head/><body><p>将指定公会标签视为好友。</p></body></html>
+<html><head/><body><p>Feel all friendly characters as friends.</p></body></html>	<html><head/><body><p>将所有友好角色视为好友。</p></body></html>
+<html><head/><body><p>Feel all party members as friends.</p></body></html>	<html><head/><body><p>将所有队伍成员视为好友。</p></body></html>
+Feel guild tags as enemies	把公会标签视为敌人
+Move to\nfriends	移动到\n好友
+<html><head/><body><p>Feel specified guild tags as enemies.</p></body></html>	<html><head/><body><p>将指定公会标签视为敌人。</p></body></html>
+<html><head/><body><p>Uncheck all enemies in the list.</p></body></html>	<html><head/><body><p>取消选中列表中的所有敌人。</p></body></html>
+<html><head/><body><p>Check all enemies in the list.</p></body></html>	<html><head/><body><p>选中列表中的所有敌人。</p></body></html>
+<html><head/><body><p>Create new enemy.</p></body></html>	<html><head/><body><p>新建敌人。</p></body></html>
+<html><head/><body><p>Edit selected enemy.</p></body></html>	<html><head/><body><p>编辑所选敌人。</p></body></html>
+<html><head/><body><p>Remove selected enemy.</p></body></html>	<html><head/><body><p>删除所选敌人。</p></body></html>
+Value:	数值：
+Enemy name:	敌人名称：
+Serial:	序列号：
+Edit enemy	编辑敌人
+<html><head/><body><p>Graphic/serial/index of element.</p></body></html>	<html><head/><body><p>元素的图形/序列号/索引。</p></body></html>
+<html><head/><body><p>Name/text of element.</p></body></html>	<html><head/><body><p>元素的名称/文本。</p></body></html>
+<html><head/><body><p>Select game object by target in the game.</p></body></html>	<html><head/><body><p>在游戏中通过目标选择游戏物体。</p></body></html>
+Friend name:	好友名称：
+Edit friend	编辑好友
+Edit ignore item	编辑忽略物品
+<html><head/><body><p>Object serial.</p><p>If -1 or 0xFFFFFFFF is specified, the serial is ignored.</p></body></html>	<html><head/><body><p>物体序列号。</p><p>若指定 -1 或 0xFFFFFFFF，则忽略序列号。</p></body></html>
+List name:	列表名称：
+Edit ignore list	编辑忽略列表
+Edit find list	编辑查找列表
+Show	显示
+Virtual keyboard	虚拟键盘
+Entr	Entr
+Num	Num
+Ins	Ins
+Win	Win
+End	End
+AltGr	AltGr
+Ctrl	Ctrl
+Enter	Enter
+Space	Space
+Home	Home
+Del	Del
+PgDn	PgDn
+Esc	Esc
+SLc	SLc
+Shift	Shift
+Caps	Caps
+Prt	Prt
+Alt	Alt
+Back	Back
+Apps	Apps
+Pause	Pause
+Tab	Tab
+PgUp	PgUp
+Mouse Wheel	鼠标滚轮
+Up	向上
+Press	按下
+Down	向下
+Mouse Buttons	鼠标按键
+Global options	全局选项
+Enable hotkeys	启用快捷键
+Pass keys to client	传递按键到客户端
+Import hotkeys	导入快捷键
+Export hotkeys	导出快捷键
+Management	管理
+Clear	清除
+Pass key to client	传递按键到客户端
+By default	默认
+<html><head/><body><p>Prefix for in-game commands.</p></body></html>	<html><head/><body><p>游戏内命令的前缀。</p></body></html>
+<html><head/><body><p>Export (save) hotkeys to file.</p></body></html>	<html><head/><body><p>导出（保存）快捷键到文件。</p></body></html>
+<html><head/><body><p>Import (load) hotkeys from file.</p></body></html>	<html><head/><body><p>从文件导入（加载）快捷键。</p></body></html>
+<html><head/><body><p>Pass hotkeys to client after execution in OA.</p></body></html>	<html><head/><body><p>在 OA 中执行后仍将快捷键传递给客户端。</p></body></html>
+<html><head/><body><p>Enable/disable hotkeys.</p></body></html>	<html><head/><body><p>启用/禁用快捷键。</p></body></html>
+The hotkey to bind to the selected action	要绑定到所选动作的快捷键
+<html><head/><body><p>If the hotkey is already set in UO options, &quot;Pass&quot; will override it with the Orion hotkey.  </p><p>&quot;Block&quot; will prevent Orion from overriding the client hotkey</p></body></html>	<html><head/><body><p>如果快捷键已在 UO 选项中设置，“传递”将用 Orion 快捷键覆盖它。  </p><p>“阻止”将防止 Orion 覆盖客户端快捷键</p></body></html>
+<html><head/><body><p>Clear hotkey for selected item.</p><p>Scripts, macros and agents will be automatically removed after restart.</p></body></html>	<html><head/><body><p>清除所选项目的快捷键。</p><p>脚本、宏和代理将在重启后自动移除。</p></body></html>
+Script mode	脚本模式
+Toggle script	切换脚本
+Run script	运行脚本
+Pause script	暂停脚本
+Resume script	继续脚本
+Terminate script	终止脚本
+Restart script	重启脚本
+Run one script	运行单个脚本
+Script from loaded file	从已加载文件运行脚本
+External code	外部代码
+Script name	脚本名称
+Use specified script file	使用指定的脚本文件
+<html><head/><body><p>Remove selected script/macro/agent hotkey.</p></body></html>	<html><head/><body><p>移除所选脚本/宏/代理的快捷键。</p></body></html>
+Pass	传递
+Block	阻止
+<html><head/><body><p>Prevent multiple instances of this script from running simultaneously</p></body></html>	<html><head/><body><p>防止此脚本的多个实例同时运行</p></body></html>
+<html><head/><body><p>Select a script name from drop-down list for run/stop/pause/resume/toggle.</p></body></html>	<html><head/><body><p>从下拉列表选择脚本名称以运行/停止/暂停/继续/切换。</p></body></html>
+<html><head/><body><p>Turn the script ON</p></body></html>	<html><head/><body><p>开启脚本</p></body></html>
+<html><head/><body><p>Run if script if it is not running, or cancel script if it is running</p></body></html>	<html><head/><body><p>若脚本未运行则运行，若正在运行则取消</p></body></html>
+Reactivate the script	重新激活脚本
+<html><head/><body><p>Stop the script</p></body></html>	<html><head/><body><p>停止脚本</p></body></html>
+<html><head/><body><p>Hotkey will resume paused script</p></body></html>	<html><head/><body><p>快捷键将继续已暂停的脚本</p></body></html>
+<html><head/><body><p>Hotkey will pause the script</p></body></html>	<html><head/><body><p>快捷键将暂停脚本</p></body></html>
+Select script file	选择脚本文件
+Orion assistant script(*.oajs *.js)	Orion 助手脚本(*.oajs *.js)
+Cast spells from book if scrolls empty	法术卷轴用尽时从法术书施法
+Complement	补全
+Record	录制
+Create fast call gump	创建快速调用界面
+Loop, sec:	循环，秒：
+Play	播放
+To script	转为脚本
+List of recorded macroses.\nPress 'Delete' to remove selected.	录制的宏列表。\n按“Delete”删除所选。
+<html><head/><body><p>List of macro actions.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>宏动作列表。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Create new macro</p></body></html>	<html><head/><body><p>新建宏</p></body></html>
+Remove selected macro	删除所选宏
+Record selected macro actions	录制所选宏动作
+<html><head/><body><p>Complement selected macro actions.</p></body></html>	<html><head/><body><p>补全所选宏动作。</p></body></html>
+Loop selected macro	循环所选宏
+Play selected macro	播放所选宏
+<html><head/><body><p>Loop delay.</p></body></html>	<html><head/><body><p>循环延迟。</p></body></html>
+<html><head/><body><p>Number of times to loop</p><p>0 - unlimited</p></body></html>	<html><head/><body><p>循环次数</p><p>0 - 无限</p></body></html>
+<html><head/><body><p>Convert this macro to a script.</p></body></html>	<html><head/><body><p>将此宏转换为脚本。</p></body></html>
+<html><head/><body><p>If macro uses scrolls but you run out, check this to use your spellbook(s) instead</p></body></html>	<html><head/><body><p>如果宏使用卷轴但卷轴用尽，勾选此项以改用你的法术书</p></body></html>
+Convert action to...	将动作转换为...
+Add a new actions:	添加新动作：
+Cancel target	取消目标
+Wait	等待
+Equipment	装备
+Original object	原始物体
+Last attack	上次攻击
+Last target	最后目标
+Enemy	敌人
+New target system	新目标系统
+Set arm	设置武器
+Disarm	卸下武器
+Arm	武器
+Set dress	设置着装
+Undress	脱下着装
+Dress	着装
+Main chat	主聊天
+Yell	喊叫
+Whisper	私聊
+Emote	动作表情
+Broadcast	广播
+Party chat	队伍聊天
+Guild chat	公会聊天
+Alliance chat	联盟聊天
+Original skill	原始技能
+Last skill	上次技能
+Original menu	原始菜单
+Any menu	任意菜单
+Set wait time	设置等待时间
+Original gump	原始界面
+Any gump	任意界面
+Select or waiting gump	选择或等待界面
+Type	类型
+Type Color	类型颜色
+Type Ground	类型地面
+Type Color Ground	类型颜色地面
+Last object	最后物体
+Self	自己
+Set new target	设置新目标
+Friend	好友
+Type+Color	类型+颜色
+Type on ground	地面类型
+Type+Color on ground	地面类型+颜色
+In original container	在原容器中
+In last container	在上次容器中
+In backpack	在背包中
+Handling	处理
+Show all scripts	显示所有脚本
+Pause scripts on disconnect	断开连接时暂停脚本
+Sort scripts in lists	在列表中排序脚本
+Script file path	脚本文件路径
+Scripts from folder	文件夹中的脚本
+Show running scripts gump	显示正在运行的脚本界面
+Editor	编辑器
+Autoreload scripts	自动重新加载脚本
+Start script in\ndebug mode	在\调试模式下启动脚本
+Help	帮助
+Select a script to Play, Pause, or Stop	选择要播放、暂停或停止的脚本
+Start selected script	启动所选脚本
+Pause/resume selected running script	暂停/继续所选运行中的脚本
+Stop selected running script	停止所选运行中的脚本
+Reload current script file	重新加载当前脚本文件
+<html><head/><body><p>Reload current script file and restart all scripts</p></body></html>	<html><head/><body><p>重新加载当前脚本文件并重启所有脚本</p></body></html>
+Save current script (Ctrl+S)	保存当前脚本 (Ctrl+S)
+Save current script, and restart the selected script from the drop-down menu (Ctrl+Alt+S)	保存当前脚本，并从下拉菜单重启所选脚本 (Ctrl+Alt+S)
+<html><head/><body><p>Wrap text lines in the script editor</p></body></html>	<html><head/><body><p>在脚本编辑器中自动换行文本</p></body></html>
+qsdb>	qsdb>
+Qt Script Debugger	Qt 脚本调试器
+Loaded Scripts	已加载的脚本
+Breakpoints	断点
+Location	位置
+Condition	条件
+Ignore-count	忽略次数
+Stack	堆栈
+Level	级别
+Name	名称
+Locals	局部变量
+Console	控制台
+Error Log	错误日志
+Debug Output	调试输出
+Debug	调试
+View	视图
+Continue	继续
+Shift+F5	Shift+F5
+Interrupt	中断
+Step Into	步入
+Step Over	步过
+Shift+F11	Shift+F11
+Step Out	步出
+Ctrl+F10	Ctrl+F10
+Run to Cursor	运行到光标处
+Run to New Script	运行到新脚本
+Toggle Breakpoint	切换断点
+Clear Debug Output	清除调试输出
+Clear Error Log	清除错误日志
+Clear Console	清除控制台
+Ctrl+F	Ctrl+F
+Find &Next	查找下一个
+Shift+F3	Shift+F3
+Find &Previous	查找上一个
+Ctrl+G	Ctrl+G
+Go to Line	转到行
+Find in Script	在脚本中查找
+Auto-reload scripts on Save	保存时自动重新加载脚本
+<html><head/><body><p>Sort the scripts in the drop-down list, in alphabetical order</p></body></html>	<html><head/><body><p>按字母顺序排列下拉列表中的脚本</p></body></html>
+<html><head/><body><p>Show all scripts in the drop-down list.</p><p>If this option is turned-off, the list will only show scripts without arguments.</p></body></html>	<html><head/><body><p>显示下拉列表中的所有脚本。</p><p>关闭此选项时，列表将只显示无参数的脚本。</p></body></html>
+<html><head/><body><p>All scripts will be paused (or terminated) if client was disconnected from a server.</p></body></html>	<html><head/><body><p>如果客户端与服务器断开连接，所有脚本将被暂停（或终止）。</p></body></html>
+Show a gump in-game that displays the current running scripts	显示一个游戏内界面，展示当前运行的脚本
+<html><head/><body><p>Running scripts list.</p><p>Double click to navigate to selected script in the editor.</p></body></html>	<html><head/><body><p>正在运行的脚本列表。</p><p>双击可在编辑器中定位到所选脚本。</p></body></html>
+<html><head/><body><p>Open a script file.</p></body></html>	<html><head/><body><p>打开脚本文件。</p></body></html>
+<html><head/><body><p>Save current script to file.</p></body></html>	<html><head/><body><p>将当前脚本保存到文件。</p></body></html>
+<html><head/><body><p>Create new script file.</p></body></html>	<html><head/><body><p>新建脚本文件。</p></body></html>
+<html><head/><body><p>Select a scripts folder.</p></body></html>	<html><head/><body><p>选择脚本文件夹。</p></body></html>
+Select scripts directory	选择脚本目录
+Unequip all	全部卸下
+Unequip before equip	装备前先卸下
+Use double click for equip items	使用双击装备物品
+Clear set items	清除套装物品
+Equip selected set	装备所选套装
+Clear hands before cast	施法前清空双手
+Apply weapon and shield to set	将武器和盾牌应用到套装
+Apply armor to set	将护甲应用到套装
+Always equip (older clients)	始终装备（旧客户端）
+Party	队伍
+Shop	商店
+Organizer	整理器
+Autoloot	自动拾取
+Scavenger	拾荒者
+<html><head/><body><p>List of equipment sets.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>装备套装列表。</p><p>双击重命名所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Unequip items in from the layer (if already equipped) before equipping an item from the list</p></body></html>	<html><head/><body><p>在装备列表中的物品之前，先从该层卸下物品（如果已装备）</p></body></html>
+<html><head/><body><p>Use double click for equip items (for sphere servers).</p></body></html>	<html><head/><body><p>使用双击装备物品（适用于 sphere 服务器）。</p></body></html>
+<html><head/><body><p>Always equip the items (for old clients).</p></body></html>	<html><head/><body><p>始终装备物品（适用于旧客户端）。</p></body></html>
+<html><head/><body><p>Unequip weapon before casts.</p></body></html>	<html><head/><body><p>施法前卸下武器。</p></body></html>
+List of items in equipment sets.\nPress 'Delete' to remove selected.	装备套装中的物品列表。\n按“Delete”删除所选。
+Add item to set from target	从目标添加物品到套装
+<html><head/><body><p>Equip selected dress set in the list.</p></body></html>	<html><head/><body><p>装备列表中选定的着装套装。</p></body></html>
+<html><head/><body><p>Unequip all items from a player.</p></body></html>	<html><head/><body><p>卸下玩家的所有物品。</p></body></html>
+<html><head/><body><p>Remember weapon and shield for selected dress set.</p></body></html>	<html><head/><body><p>记住所选着装套装的武器和盾牌。</p></body></html>
+<html><head/><body><p>Remember equipment (except weapon and shield) for selected dress set.</p></body></html>	<html><head/><body><p>记住所选着装套装的装备（武器和盾牌除外）。</p></body></html>
+<html><head/><body><p>Creal all items from selected dress set.</p></body></html>	<html><head/><body><p>清除所选着装套装的所有物品。</p></body></html>
+Auto accept all invities	自动接受所有邀请
+Auto accept invities from\nfriends	自动接受来自\n好友的邀请
+Auto decline all invities	自动拒绝所有邀请
+Auto decline invities from\nenemies	自动拒绝来自\n敌人的邀请
+<html><head/><body><p>List of player to auto accept their party invites.</p><p>Double click to rename.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>自动接受其队伍邀请的玩家列表。</p><p>双击重命名。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Auto accept all received party invites from all players.</p></body></html>	<html><head/><body><p>自动接受来自所有玩家的队伍邀请。</p></body></html>
+<html><head/><body><p>Auto accept all received party invites from palyers in a friend list.</p></body></html>	<html><head/><body><p>自动接受来自好友列表中玩家的队伍邀请。</p></body></html>
+<html><head/><body><p>Auto decline all received party invites from all players.</p></body></html>	<html><head/><body><p>自动拒绝来自所有玩家的队伍邀请。</p></body></html>
+<html><head/><body><p>Auto decline all received party invites from palyers in a enemies list.</p></body></html>	<html><head/><body><p>自动拒绝来自敌人列表中玩家的队伍邀请。</p></body></html>
+<html><head/><body><p>List of player to auto decline party invites.</p><p>Double click to rename.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>自动拒绝其队伍邀请的玩家列表。</p><p>双击重命名。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Add new Player to auto decline</p></body></html>	<html><head/><body><p>添加新的自动拒绝玩家</p></body></html>
+<html><head/><body><p>Edit selected player from the Decline list</p></body></html>	<html><head/><body><p>编辑拒绝列表中所选的玩家</p></body></html>
+<html><head/><body><p>Remove selected player from the Decline list</p></body></html>	<html><head/><body><p>从拒绝列表中删除所选玩家</p></body></html>
+<html><head/><body><p>Edit the selected player in the list</p></body></html>	<html><head/><body><p>编辑列表中所选的玩家</p></body></html>
+<html><head/><body><p>Edit the selected player from the Accept list</p></body></html>	<html><head/><body><p>编辑接受列表中所选的玩家</p></body></html>
+<html><head/><body><p>Add new Player to auto accept</p></body></html>	<html><head/><body><p>添加新的自动接受玩家</p></body></html>
+Member name:	成员名称：
+Edit party autoaccept	编辑队伍自动接受
+Edit party autodecline	编辑队伍自动拒绝
+Are you sure you want to delete the auto decline player '0x00000000 New object'?	确定要删除自动拒绝玩家“0x00000000 新物体”吗？
+Question	问题
+Are you sure you want to delete the auto accept player '0x00000000 New object'?	确定要删除自动接受玩家“0x00000000 新物体”吗？
+Show shopping progress bar	显示购物进度条
+Auto buy list:	自动购买列表：
+New shop list	新建商店列表
+Auto sell list:	自动出售列表：
+Buy restock	补货购买
+Vendor Name	供应商名称
+Edit shop list items	编辑商店列表物品
+<html><head/><body><p>Shopping list profiles.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>购物清单配置文件。</p><p>双击重命名所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Create new a shop list.</p></body></html>	<html><head/><body><p>新建商店列表。</p></body></html>
+<html><head/><body><p>Copy selected shop list.</p></body></html>	<html><head/><body><p>复制所选商店列表。</p></body></html>
+<html><head/><body><p>Edit selected shop list.</p></body></html>	<html><head/><body><p>编辑所选商店列表。</p></body></html>
+<html><head/><body><p>Remvoe selected shop list.</p></body></html>	<html><head/><body><p>删除所选商店列表。</p></body></html>
+<html><head/><body><p>Vendor name for say buy/sell.</p></body></html>	<html><head/><body><p>用于说“购买/出售”的供应商名称。</p></body></html>
+<html><head/><body><p>Buy selected shop list.</p></body></html>	<html><head/><body><p>购买所选商店列表。</p></body></html>
+<html><head/><body><p>Buy in restock mode selected shop list.</p></body></html>	<html><head/><body><p>以补货模式购买所选商店列表。</p></body></html>
+Sell selected shop list.	出售所选商店列表。
+<html><head/><body><p>Automatically buy from the selected shop list.</p></body></html>	<html><head/><body><p>自动从所选商店列表购买。</p></body></html>
+<html><head/><body><p>Auto buy shop list name.</p></body></html>	<html><head/><body><p>自动购买商店列表名称。</p></body></html>
+<html><head/><body><p>Automatically sell from the selected shop list.</p></body></html>	<html><head/><body><p>自动从所选商店列表出售。</p></body></html>
+<html><head/><body><p>Auto sell shop list name.</p></body></html>	<html><head/><body><p>自动出售商店列表名称。</p></body></html>
+<html><head/><body><p>Show shopping progress dialog.</p></body></html>	<html><head/><body><p>显示购物进度对话框。</p></body></html>
+<html><head/><body><p>Maximum count of item stacks in the shop list.</p></body></html>	<html><head/><body><p>商店列表中物品堆叠的最大数量。</p></body></html>
+<html><head/><body><p>Maximum total sell price. Sell agent will stop if this price is reached</p></body></html>	<html><head/><body><p>最高总售价。达到此价格时出售代理将停止</p></body></html>
+<html><head/><body><p>Shop delay for one item in list.</p><p>The total value of shop delay is calculated on the basis of the number of items for purchase/sold (only those that are actually bought/sold) multiplied by this value.</p></body></html>	<html><head/><body><p>列表中单件物品的商店延迟。</p><p>商店延迟总值根据实际购买/出售的物品数量（仅限实际买入/卖出的）乘以此值计算。</p></body></html>
+<html><head/><body><p>The wait time for the shop list to open.</p><p>If the list does not appear in the specified time, the hook is canceled.</p></body></html>	<html><head/><body><p>等待商店列表打开的时间。</p><p>如果列表未在指定时间内出现，则取消挂钩。</p></body></html>
+<html><head/><body><p>The wait time for the appearance of the shop list.</p><p>If the list does not appear in the specified time, the hook is canceled.</p></body></html>	<html><head/><body><p>等待商店列表出现的时间。</p><p>如果列表未在指定时间内出现，则取消挂钩。</p></body></html>
+<html><head/><body><p>Maximum total sell price.</p><p>0 - unlimited.</p></body></html>	<html><head/><body><p>最高总售价。</p><p>0 - 无限。</p></body></html>
+<html><head/><body><p>Maximum count of item stacks in the shop list.</p><p>0 - unlimited.</p></body></html>	<html><head/><body><p>商店列表中物品堆叠的最大数量。</p><p>0 - 无限。</p></body></html>
+Containers	容器
+Restock	补货
+Stack items	堆叠物品
+Ignore Lists	忽略列表
+Start	开始
+<html><head/><body><p>List of available organizers.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>可用整理器列表。</p><p>双击重命名所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+Find Lists.  Go to the Lists->Find tab to edit these	查找列表。前往“列表->查找”选项卡编辑
+Object serial or alias from Lists/Objects to search items and move it from this container	来自“列表/物体”的物体序列号或别名，用于搜索物品并从此容器移出
+Object serial or alias from Lists/Objects to move found items in to this container	来自“列表/物体”的物体序列号或别名，用于将找到的物品移入此容器
+Use restock mode.\nFor correct restock mode you need to specify 'Count' field for items in selected FindList.	使用补货模式。\n要正确使用补货模式，需要在所选查找列表中为物品指定“计数”字段。
+<html><head/><body><p>Stack items to one stack.</p></body></html>	<html><head/><body><p>将物品堆叠为一堆。</p></body></html>
+Set container 'To' from target	从目标设置容器“到”
+Set container 'From' from target	从目标设置容器“从”
+Start or stop current selected Organizer in the list	启动或停止列表中当前所选的整理器
+<html><head/><body><p>Remove selected organizer.</p></body></html>	<html><head/><body><p>删除所选整理器。</p></body></html>
+<html><head/><body><p>Rename selected organizer.</p></body></html>	<html><head/><body><p>重命名所选整理器。</p></body></html>
+<html><head/><body><p>Create new organizer.</p></body></html>	<html><head/><body><p>新建整理器。</p></body></html>
+Edit orgalizer list	编辑整理器列表
+Find lists:	查找列表：
+Ignore lists:	忽略列表：
+Loot bag:	拾取袋：
+Check weight limit	检查重量限制
+Check LOS	检查视线（LOS）
+<html><head/><body><p>List of saved autoloots.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>已保存的自动拾取列表。</p><p>双击重命名所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Check corpse in LOS when looting.</p></body></html>	<html><head/><body><p>拾取时检查尸体是否在视线内。</p></body></html>
+<html><head/><body><p>Run selected autoloot.</p></body></html>	<html><head/><body><p>运行所选自动拾取。</p></body></html>
+<html><head/><body><p>Remove selected autollot.</p></body></html>	<html><head/><body><p>删除所选自动拾取。</p></body></html>
+<html><head/><body><p>Rename selected autollot.</p></body></html>	<html><head/><body><p>重命名所选自动拾取。</p></body></html>
+<html><head/><body><p>Create new autoloot.</p></body></html>	<html><head/><body><p>新建自动拾取。</p></body></html>
+Loot bag	拾取袋
+Ignore lists	忽略列表
+Find lists	查找列表
+<html><head/><body><p>List of saved Scavenger profiles.</p><p>Double click to rename.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>已保存的拾荒者配置文件列表。</p><p>双击重命名。</p><p>按“Delete”删除所选。</p></body></html>
+See Lists->Find to edit find lists	前往“列表->查找”编辑查找列表
+The lootbag where scavenged object will be stored	拾荒所得物品存放的拾取袋
+<html><head/><body><p>Run selected scavenger</p></body></html>	<html><head/><body><p>运行所选拾荒者</p></body></html>
+Base	基础
+Real	实际
+Delta	增量
+Cap	上限
+Copy selected to clipboard	复制所选到剪贴板
+Reset skills delta	重置技能增量
+Copy all to clipboard	全部复制到剪贴板
+Apply	应用
+<html><head/><body><p>Skills list.</p></body></html>	<html><head/><body><p>技能列表。</p></body></html>
+<html><head/><body><p>Apply all skills state.</p></body></html>	<html><head/><body><p>应用所有技能状态。</p></body></html>
+<html><head/><body><p>Up/Down/Lock state for all skills.</p></body></html>	<html><head/><body><p>所有技能的升/降/锁定状态。</p></body></html>
+<html><head/><body><p>Copy information about only selected skill to clipboard.</p></body></html>	<html><head/><body><p>仅将所选技能的信息复制到剪贴板。</p></body></html>
+<html><head/><body><p>Copy all skills information to clipboard.</p></body></html>	<html><head/><body><p>将所有技能信息复制到剪贴板。</p></body></html>
+<html><head/><body><p>Reset delta for all skills.</p></body></html>	<html><head/><body><p>重置所有技能的增量。</p></body></html>
+Text replaces	文本替换
+Sound	声音
+Blind zones	盲区
+Speech	语音
+<html><head/><body><p>Create new speech filter item.</p></body></html>	<html><head/><body><p>新建语音过滤项。</p></body></html>
+Edit filter speech	编辑语音过滤
+Full match	完全匹配
+<html><head/><body><p>List of text replaces.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>文本替换列表。</p><p>双击编辑所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+<html><head/><body><p>Create new text replace.</p></body></html>	<html><head/><body><p>新建文本替换。</p></body></html>
+Mode:	模式：
+Original text:	原始文本：
+Serials:	序列号：
+Replace text:	替换文本：
+Edit filter replaces	编辑替换过滤
+All	全部
+System to overhead	系统消息转头顶
+RegExp replaces	正则表达式替换
+ASCII to Unicode	ASCII 转 Unicode
+Block message	阻止消息
+<html><head/><body><p>Original text for search.</p></body></html>	<html><head/><body><p>用于搜索的原始文本。</p></body></html>
+<html><head/><body><p>Text for replace.</p></body></html>	<html><head/><body><p>用于替换的文本。</p></body></html>
+<html><head/><body><p>Text type for search.</p></body></html>	<html><head/><body><p>用于搜索的文本类型。</p></body></html>
+<html><head/><body><p>Check text owner. Can be enumerated with |</p></body></html>	<html><head/><body><p>检查文本所有者。可用 | 枚举</p></body></html>
+<html><head/><body><p>Extended search mode.</p></body></html>	<html><head/><body><p>扩展搜索模式。</p></body></html>
+<html><head/><body><p>Full match text or search specified text part.</p></body></html>	<html><head/><body><p>完全匹配文本或搜索指定的文本片段。</p></body></html>
+<html><head/><body><p>Move replaced system messages to player overhead.</p></body></html>	<html><head/><body><p>将被替换的系统消息移到玩家头顶。</p></body></html>
+Allow sounds only in area	仅允许区域内声音
+End Y	结束 Y
+Start Y	起始 Y
+End X	结束 X
+Start X	起始 X
+Set current	设为当前
+<html><head/><body><p>List of sound filters.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>	<html><head/><body><p>声音过滤列表。</p><p>双击编辑所选项目。</p><p>按“Delete”删除所选。</p></body></html>
+Sound name:	声音名称：
+Index:	索引：
+Edit sound filter	编辑声音过滤
+Are you sure you want to delete the sound filter '0 // New sound'?	确定要删除声音过滤“0 // 新声音”吗？
+0 - Felucca, 1 - Trammel, 2 - Ilshenar\n3 - Malas, 4 - Tokuno, 5 - TerMur	0 - 菲卢卡, 1 - 特拉梅尔, 2 - 伊尔谢纳\n3 - 马拉斯, 4 - 东京, 5 - 特穆尔
+New blind zone dialog	新建盲区对话框
+Map (facet) index	地图（位面）索引
+Enter profile name	输入配置文件名称
+Minimum	最小值
+Medium	中值
+Custom items	自定义物品
+Statusbar middle	中间状态栏
+Abyss ability item counter	深渊能力物品计数器
+name	名称
+server	服务器
+Item name:	物品名称：
+Edit display item	编辑显示物品
+Draw characters status in the world	在世界中绘制角色状态
+Changing trees to stumps	将树改为树桩
+Marking cave tiles	标记洞穴图块
+No vegetation	无植被
+No fields animation	无力场动画
+Colored characters state	角色状态着色
+Change fields to tiles	将力场改为图块
+Draw aura	绘制光环
+No draw roofs	不绘制屋顶
+Boxhack	Boxhack
+Available dark nights	可用的黑暗夜晚
+Available object handles	可用的物体手柄
+Pull statusbars from area	从区域拉取状态栏
+New transparent foliages	新的透明植被
+Clearing the way	清路
+Auto open doors	自动开门
+Auto follow	自动跟随
+Highlight spell areas	高亮法术区域
+Full static transparency	完全静态透明
+Replace graphic	替换图形
+World map gump	世界地图界面
+Gridded containers	网格容器
+Out of range statusbars	超出范围的状态栏
+Enable effect lights	启用特效光
+Corpses autoopen	尸体自动打开
+Sound filter	声音过滤
+Light filter	光照过滤
+Weather filter	天气过滤
+Season filter	季节过滤
+No death screen	无死亡画面
+Reserved	保留
+Tracker	追踪器
+Looped macros	循环宏
+Fast rotation	快速旋转
+Recurse search	递归搜索
+Autostart	自动启动
+Ignore staminacheck	忽略耐力检查
+Party agent	队伍代理
+Shop agent	商店代理
+Tray icon	托盘图标
+Sound echo	声音回显
+Animation echo	动画回显
+Effect echo	特效回显
+Map echo	地图回显
+Speech filter	语音过滤
+Text replace	文本替换
+Reconnector	重连器
+Recount containers	重新统计容器
+Damage echo	伤害回显
+Information	信息
+Text window	文本窗口
+Containers search	容器搜索
+Ground search	地面搜索
+Resend	重新发送
+Journal	日志
+Rename mounts	重命名坐骑
+Hide	隐藏
+Move items	移动物品
+Morph	变形
+Emote actions	动作表情
+Find/Ignore types	查找/忽略类型
+Find arrays	查找数组
+Client options	客户端选项
+Corpse search	尸体搜索
+Extended menu	扩展菜单
+Buffs	增益状态
+Trading	交易
+Friend list	好友列表
+Enemy list	敌人列表
+Font color	字体颜色
+Extended target tile	扩展目标地砖
+Removed objects position	已移除物体的位置
+Extended gumps	扩展界面
+Objects property	物体属性
+Character profile	角色档案
+Prompts	提示
+Statusbars control	状态栏控制
+Log out	登出
+Timers	计时器
+Gumps handling	界面处理
+Tile handling	地砖处理
+HTTP requests	HTTP 请求
+Sockets	Sockets
+Echo Sounds	回显声音
+Echo Animations	回显动画
+Echo Effects	回显特效
+Echo Journal	回显日志
+Echo Damage	回显伤害
+Echo Global Chat	回显全局聊天
+R'World	R'World
+loveboom	loveboom
+loveboom2	loveboom2
+Black	Black
+TrueUO	TrueUO
+On/Off hotkeys	开/关快捷键
+Common	通用
+Animal control	动物控制
+Single	单个
+Vendor control	供应商控制
+One	一
+Slow	慢
+Full	完整
+Information inspectors	信息检查器
+Orion map	Orion 地图
+Actions	动作
+Moving items	移动物品
+Say	说话
+Flying	飞行
+Mount	坐骑
+Show names	显示名称
+Use object	使用物体
+Use potion	使用药水
+Use wand	使用魔杖
+Combat	战斗
+WarMode	战斗模式
+Bandage	绷带
+Sallos targets	Sallos 目标
+Abilities	能力
+Primary	主要
+Secondary	次要
+Targets	目标
+On object	在物体上
+On ground	在地面
+New target system set	新目标系统设置
+Add or remove	添加或移除
+Set	设置
+Spells	法术
+Last	上一个
+Invoke virtue	唤起美德
+No selected plugin!	未选择插件！
+No selected plugin	未选择插件
+Configuration saved	配置已保存
+An instance of the application is already running!	应用程序的一个实例已在运行！

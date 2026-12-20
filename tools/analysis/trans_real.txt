@@ -1,0 +1,1055 @@
+Sphere
+Key 3:
+Key 2:
+Key 1:
+Seed:
+Encryption key 1
+Encryption key 2
+Encryption key 3
+Options
+seconds
+Wait target delay (ms):
+Use objects distance:
+Object search distance:
+Move items delay (ms):
+Keep corpse timer (ms):
+Open corpses distance:
+Max journal lines:
+Auto open corpses:
+Use items delay (ms):
+Sys print color:
+Title Bar Data
+Text color:
+Background color:
+Graphic:
+Color:
+Type:
+Text:
+Minimum:
+Middle:
+Normal:
+Title Data
+Find Lists
+List Contents
+Ignore list:
+Selected ignore list content:
+1 line - 1 tag, case sensetive
+Command prefix:
+Hotkey:
+Macros
+Macro Actions
+Count:
+Line index:
+Replace:
+MousePos: Ctrl+Q for snap
+Search
+Set Items
+Equipment Sets
+Players to auto-decline
+Players to auto-accept
+Fail-to-open timeout (sec):
+Shop delay for 1 stack in list (ms):
+Max shop stacks (0 - unlimited):
+Max total sell price (0 - unlimited):
+Shop Lists
+Organizers
+To:
+From:
+Autoloots:
+Scavengers
+Int:
+Statsum:
+Skillsum:
+Str:
+Stats info:
+Set all skills:
+Dex:
+Speech list:
+Text replace list:
+Sound list:
+Blind zones list:
+Vendor list:
+My list:
+OA Commands
+Assistant Messages
+Show change target alerts
+Block system prints
+Block char prints
+Show all
+Show new target name
+Profiles
+New
+Save
+Rename
+Copy
+Delete
+House control
+Animal and vendor control
+Ship control
+Open Map
+Auto reconnect after
+Orion Theme
+Fusion
+Options 1
+Options 2
+Display
+Lists
+Hotkeys
+Scripts
+Agents
+Skills
+Filters
+Characters to display status:\n(Double-click for rename)
+Map example:
+Properties:
+Property search priority - the position of the property in the list.\nThe container cell with the item is highlighted with the first property color found.\nCase-insensitive, you can specify part of the property name.\nMin value temporarily unused. Checking only if the property exists
+Auto-open nearby corpses
+Count the steps taken while hidden/stealthing
+Check this to keep light levels at maximum. No need to cast Night Sight
+<html><head/><body><p>Filter out certain sounds.</p><p>Go to the Filters tab to edit the Sounds filter list.</p></body></html>
+Disable weather effects when checked
+Disable Seasons when checked
+Remove black screen after death (stay colorized)
+Disable the confirmation pop-up on death/revive
+Enable tracker (quest arrow to last player's corpse)
+Orion Assistant window will stay on top
+Fast rotation when the character changes direction
+Search sub-containers (For example: Bags within your backpack or bankbox)
+Automatically run function 'Autostart' after login
+Ignore stamina check for walking through characters
+Minimize Orion window to tray
+Save all sounds in the journal
+Save all animations in the journal
+Save all effects in the journal
+<html><head/><body><p>Enable speech filter.</p><p>Go to the Filters tab to edit the Speech filter list.</p></body></html>
+<html><head/><body><p>Enable text replacement.</p><p>Go to the Filters tab to edit the Text replacement filter list.</p></body></html>
+Use object inspector window instead of the text window
+Turn-off gray screen during death
+Turn-off garbage collector for game objects by distance
+Save all system prints in the journal
+Go to the Filters tab to edit Blind Zones
+Save all damage in the journal
+Save all global chat in the journal
+Change the Orion color scheme
+windowsvista
+Windows
+Dark
+Block all internal and script character prints
+Block all internal and script prints
+Display notifications when changing targets by hotkeys
+Open animal and verdor control dialog
+Open house control dialog
+Show all available OA in-game commands
+Open ship control dialog
+Open internal map
+Remove current assistant profile
+Rename current assistant profile
+Copy current assistant profile
+Save current assistant profile
+Create new assistant profile
+Assistant profiles list
+Open/loot only evil corpses
+Smart last target
+Recount Containers w/ find list:
+Always
+Max target distance:
+Show character status
+Match Name in Fullname\n(restart requried)
+Use new targeting packets for hotkeys (spells/skills)
+Font color:
+Other chat\nfont color:
+Light level: 0
+Assistant windows opacity:
+Stealth steps counter
+Overhead notification
+Count turns
+Overhead message text for remaining steps
+Add command
+Set title from group
+Title Bar Style
+Colored graphical
+Show stats in title
+Use notoriety color in title
+Highlight reagents
+Big font
+Double images
+Alias Editor
+Group Editor
+Configuration
+<html><head/><body><p><span style=" font-size:10pt;">List of aliases used in the Configuration tab.</span></p></body></html>
+Disabled
+Text
+Colored text
+<html><head/><body><p>Insert a built-in command.</p></body></html>
+<html><head/><body><p>Load title data for display from the group.</p></body></html>
+<html><head/><body><p>Use big font for text in the title.</p></body></html>
+<html><head/><body><p>Highlight spell reagents after casting.</p></body></html>
+<html><head/><body><p>Non-item text color in the title.</p></body></html>
+<html><head/><body><p>Title background color.</p><p>When value is rgb(0,0,0) this field is not used</p></body></html>
+<html><head/><body><p>Show hits/mana/stam in the title.</p></body></html>
+<html><head/><body><p>Use your current notoriety color on the title-bar name</p></body></html>
+<html><head/><body><p>Client title draw mode.</p></body></html>
+Animal and Vendor Control
+Animals:
+Come
+Go
+Follow
+Stay
+Guard
+Stop
+Transfer
+Release
+Attack
+Drop
+Give
+Kill
+Vendors:
+Buy
+Bye
+Stock
+Sell
+Hire
+Price
+Status
+Stay on top
+House Control
+Lock down
+Secure
+Ban
+Trash
+Remove
+Strongbox
+I wish to lock this down
+I wish to release this
+I wish to secure this
+I wish to place a strongbox
+I wish to place a trash barrel
+Remove thyself
+I ban thee
+Ship Control
+Anchors
+Raise
+Turning
+Moving
+Normal
+Forward Left
+Forward
+Forward Right
+Left
+Right
+Backward Left
+Backward
+Backward Right
+Drop Anchor
+Raise Anchor
+Turn Around
+Turn Left
+Turn Right
+Text Dialog
+Max distance to search for objects on the ground
+Max distance to open corpses
+Max delay to wait for a target to open
+Use items queue delay
+Auto-open corpses mode
+<html><head/><body><p>Open only <span style=" color:#878787;">crimina</span>l/<span style=" color:#767676;">gray</span>/<span style=" color:#ff5500;">enemy</span>/<span style=" color:#ff0000;">murderer</span> corpses.</p><p>Works only for corpses, whose death the player saw.</p></body></html>
+Max distance for targeting objects in the world
+Delay for moving items
+How long to keep corpses in Orion's memory
+Tile distance for using items on the ground
+Enable auto recounting for containers
+Auto recount containers graphics
+Use the required occurrence of the name (which comes in the package) to calculate the full name.
+The number of journal lines to keep in Orion's memory
+Enable smart last targeting.
+Player's font color
+Replace player's chat font color
+Replace other characters font color
+Other characters font color
+Game light level
+Assistant window opacity
+Select prints color
+Select other characters font color
+Select player's font color
+Overhead notification for stealth steps, instead of system messages
+Count turns during stealth steps
+Message for detect
+Move to overhead remaining steps in stealth message
+System messages color
+Properties
+Player name
+Value
+Colors
+Background
+Use background
+Calculate colors\nin percents
+<html><head/><body><p>Display item type.</p><p>Used to select the calculation type and display the item in the client title.</p></body></html>
+<html><head/><body><p>Text for display item in the client title.</p></body></html>
+<html><head/><body><p>Display item graphic.</p></body></html>
+<html><head/><body><p>Display item color.</p></body></html>
+<html><head/><body><p>Use backgraound for the item.</p></body></html>
+<html><head/><body><p>Colors will be calculated based on the percentage of item values.</p></body></html>
+<html><head/><body><p>Normal state color.</p></body></html>
+<html><head/><body><p>Value to change state to 'middle'.</p></body></html>
+<html><head/><body><p>Value to change state to 'minimum'.</p></body></html>
+Server name
+Statusbar small
+Statusbar large
+Hitpoints
+Max hitpoints
+Hitpoints / [Max hitpoints]
+Mana
+Max mana
+Mana / [Max mana]
+Stamina
+Max stamina
+Stamina / [Max stamina]
+Strength
+Intelligence
+Dexterity
+Weight
+Max weight
+Weight / [Max weight]
+Armor rating
+Gold
+Followers
+Max followers
+Tithing points
+Luck
+Fire resistance
+Cold resistance
+Poison resistance
+Energy resistance
+Max physical resistance
+Max fire resistance
+Max cold resistance
+Max poison resistance
+Max energy resistance
+Min damage
+Max damage
+Defence chance
+Max defence chance
+Attack chance
+Weapon speed
+Weapon damage
+Lower reagents cost
+Spell damage
+Cast recovery
+Cast speed
+Lower mana cost
+Facet
+Any item counter
+Edit
+Objects
+Find
+Ignore
+Friends
+Enemies
+Types
+<html><head/><body><p>List of type aliases.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Create new type alias.</p></body></html>
+<html><head/><body><p>Edit selected type alias.</p></body></html>
+<html><head/><body><p>Remove selected type alias.</p></body></html>
+Set as dress bag
+Unset dress bag
+Set as catch bag
+Unset catch bag
+<html><head/><body><p>List of object aliases.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Create new object alias.</p></body></html>
+<html><head/><body><p>Edit selected object alias.</p></body></html>
+<html><head/><body><p>Remove selected object alias.</p></body></html>
+<html><head/><body><p>Set selected object alias as dress bag.</p></body></html>
+<html><head/><body><p>Set selected object alias as catch bag.</p></body></html>
+Dress bag from target
+<html><head/><body><p>Catch bag from target</p></body></html>
+<html><head/><body><p>Reset a dress bag.</p></body></html>
+<html><head/><body><p>Reset a catch bag.</p></body></html>
+Edit properties
+<html><head/><body><p>Find lists.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>List of find items.</p><p>Double click to edit selected item.</p><p>Double click+CTRL to edit properties for selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Create new find list.</p></body></html>
+<html><head/><body><p>Rename selected find list.</p></body></html>
+<html><head/><body><p>Copy selected find list.</p></body></html>
+<html><head/><body><p>Remove selected find list.</p></body></html>
+<html><head/><body><p>Create new find item.</p></body></html>
+<html><head/><body><p>Edit selected find item.</p></body></html>
+<html><head/><body><p>Remove selected find item.</p></body></html>
+<html><head/><body><p>Edit properties for selected find item.</p></body></html>
+Edit item property for: 0x0EED : 0x0000 //GOLD
+Property name
+Min value
+Max value
+Add
+Edit list of available properties
+<html><head/><body><p>Properties list.</p></body></html>
+<html><head/><body><p>Add new property.</p></body></html>
+<html><head/><body><p>Open dialog of saved properties for search.</p></body></html>
+Ignored properties list for PropertiesCount\n(double-click for edit)
+Properties list (double-click for edit):
+Properties dialog
+<html><head/><body><p>Remove selected property.</p></body></html>
+PropertiesCount
+Balanced
+Cold Resist
+Damage Increase
+Defense Chance Increase
+Dexterity Bonus
+Energy Resist
+Faster Cast Recovery
+Enhance Potion
+Energy Damage
+Poison Damage
+Fire Damage
+Cold Damage
+Physical Damage
+Faster Casting
+Gold Increase
+Fire Resist
+Hit Chance Increase
+Hit Energy Area
+Hit Dispel
+Hit Cold Area
+Hit Fire Area
+Hit Fireball
+Hit Life Leech
+Hit Point Increase
+Hit Point Regeneration
+Hit Stamina Leech
+Hit Poison Area
+Hit Physical Area
+Hit Mana Leech
+Hit Magic Arrow
+Hit Lower Defense
+Hit Lower Attack
+Hit Lightning
+Hit Harm
+Intelligence Bonus
+Lower Mana Cost
+Lower Reagent Cost
+Lower Requirements
+Mana Increase
+Mana Regeneration
+Physical Resist
+Poison Resist
+Night Sight
+Spell Channeling
+Spell Damage Increase
+Splintering Weapon
+Stamina Increase
+Stamina Regeneration
+Swing Speed Increase
+Velocity
+Self Repair
+Reflect Physical Damage
+Mage Armor
+Strength Bonus
+Water Elemental Slayer
+Troll Slayer
+Undead Slayer
+Terathan Slayer
+Spider Slayer
+Snow Elemental Slayer
+Snake Slayer
+Scorpion Slayer
+Reptile Slayer
+Repond Slayer
+Poison Elemental Slayer
+Orc Slayer
+Ophidian Slayer
+Ogre Slayer
+Lizardman Slayer
+Gargoyle Slayer
+Fire Elemental Slayer
+Elemental Slayer
+Earth Elemental Slayer
+Dragon Slayer
+Demon Slayer
+Blood Elemental Slayer
+Arachnid Slayer
+Air Elemental Slayer
+Magic Arrow Charges
+Lightning Charges
+Healing Charges
+Harm Charges
+Greater Healing Charges
+Fireball Charges
+Minor Magic Item
+Lesser Magic Item
+Greater Magic Item
+Major Magic Item
+Lesser Artifact
+Greater Artifact
+Major Artifact
+Legendary Artifact
+Serial
+Price:
+Comment:
+Edit find item
+Select by target
+Comment for this element
+<html><head/><body><p>Object graphic.</p><p>If -1 or 0xFFFF is specified, the graphic is ignored.</p></body></html>
+<html><head/><body><p>Object color.</p><p>If -1 or 0xFFFF is specified, the color is ignored.</p></body></html>
+Count of items to move in Organizer.\n\n0 - all items.
+Select object for auto complete fields
+<html><head/><body><p>Accept changes.</p></body></html>
+<html><head/><body><p>Cancel changes.</p></body></html>
+<html><head/><body><p>List of ignore lists.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>List of ignore items.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Copy selected ignore list.</p></body></html>
+<html><head/><body><p>Create new ignore list.</p></body></html>
+<html><head/><body><p>Rename selected ignore list.</p></body></html>
+<html><head/><body><p>Remove selected ignore list.</p></body></html>
+<html><head/><body><p>Create new ignore item.</p></body></html>
+<html><head/><body><p>Edit selected ignore item.</p></body></html>
+<html><head/><body><p>Remove selected ignore item.</p></body></html>
+Feel party members as friends
+Feel friendly (green) mobiles as friends
+Feel guild tags as friends
+Move to\nenemies
+Uncheck all
+Check all
+<html><head/><body><p>List of friends.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Check all friends in the list.</p></body></html>
+<html><head/><body><p>Uncheck all friends in the list.</p></body></html>
+<html><head/><body><p>Add new friend.</p></body></html>
+<html><head/><body><p>Edit selected friend.</p></body></html>
+<html><head/><body><p>Remove selected friend.</p></body></html>
+<html><head/><body><p>Guild tags, one tag - one line.</p></body></html>
+<html><head/><body><p>Feel specified guild tags as friends.</p></body></html>
+<html><head/><body><p>Feel all friendly characters as friends.</p></body></html>
+<html><head/><body><p>Feel all party members as friends.</p></body></html>
+Feel guild tags as enemies
+Move to\nfriends
+<html><head/><body><p>Feel specified guild tags as enemies.</p></body></html>
+<html><head/><body><p>Uncheck all enemies in the list.</p></body></html>
+<html><head/><body><p>Check all enemies in the list.</p></body></html>
+<html><head/><body><p>Create new enemy.</p></body></html>
+<html><head/><body><p>Edit selected enemy.</p></body></html>
+<html><head/><body><p>Remove selected enemy.</p></body></html>
+Value:
+Enemy name:
+Serial:
+Edit enemy
+<html><head/><body><p>Graphic/serial/index of element.</p></body></html>
+<html><head/><body><p>Name/text of element.</p></body></html>
+<html><head/><body><p>Select game object by target in the game.</p></body></html>
+Friend name:
+Edit friend
+Edit ignore item
+<html><head/><body><p>Object serial.</p><p>If -1 or 0xFFFFFFFF is specified, the serial is ignored.</p></body></html>
+List name:
+Edit ignore list
+Edit find list
+Show
+Virtual keyboard
+Entr
+Num
+Ins
+Win
+End
+AltGr
+Ctrl
+Enter
+Space
+Home
+Del
+PgDn
+Esc
+SLc
+Shift
+Caps
+Prt
+Alt
+Back
+Apps
+Pause
+Tab
+PgUp
+Mouse Wheel
+Up
+Press
+Down
+Mouse Buttons
+Global options
+Enable hotkeys
+Pass keys to client
+Import hotkeys
+Export hotkeys
+Management
+Clear
+Pass key to client
+By default
+<html><head/><body><p>Prefix for in-game commands.</p></body></html>
+<html><head/><body><p>Export (save) hotkeys to file.</p></body></html>
+<html><head/><body><p>Import (load) hotkeys from file.</p></body></html>
+<html><head/><body><p>Pass hotkeys to client after execution in OA.</p></body></html>
+<html><head/><body><p>Enable/disable hotkeys.</p></body></html>
+The hotkey to bind to the selected action
+<html><head/><body><p>If the hotkey is already set in UO options, &quot;Pass&quot; will override it with the Orion hotkey.  </p><p>&quot;Block&quot; will prevent Orion from overriding the client hotkey</p></body></html>
+<html><head/><body><p>Clear hotkey for selected item.</p><p>Scripts, macros and agents will be automatically removed after restart.</p></body></html>
+Script mode
+Toggle script
+Run script
+Pause script
+Resume script
+Terminate script
+Restart script
+Run one script
+Script from loaded file
+External code
+Script name
+Use specified script file
+<html><head/><body><p>Remove selected script/macro/agent hotkey.</p></body></html>
+Pass
+Block
+<html><head/><body><p>Prevent multiple instances of this script from running simultaneously</p></body></html>
+<html><head/><body><p>Select a script name from drop-down list for run/stop/pause/resume/toggle.</p></body></html>
+<html><head/><body><p>Turn the script ON</p></body></html>
+<html><head/><body><p>Run if script if it is not running, or cancel script if it is running</p></body></html>
+Reactivate the script
+<html><head/><body><p>Stop the script</p></body></html>
+<html><head/><body><p>Hotkey will resume paused script</p></body></html>
+<html><head/><body><p>Hotkey will pause the script</p></body></html>
+Select script file
+Orion assistant script(*.oajs *.js)
+Cast spells from book if scrolls empty
+Complement
+Record
+Create fast call gump
+Loop, sec:
+Play
+To script
+List of recorded macroses.\nPress 'Delete' to remove selected.
+<html><head/><body><p>List of macro actions.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Create new macro</p></body></html>
+Remove selected macro
+Record selected macro actions
+<html><head/><body><p>Complement selected macro actions.</p></body></html>
+Loop selected macro
+Play selected macro
+<html><head/><body><p>Loop delay.</p></body></html>
+<html><head/><body><p>Number of times to loop</p><p>0 - unlimited</p></body></html>
+<html><head/><body><p>Convert this macro to a script.</p></body></html>
+<html><head/><body><p>If macro uses scrolls but you run out, check this to use your spellbook(s) instead</p></body></html>
+Convert action to...
+Add a new actions:
+Cancel target
+Wait
+Equipment
+Original object
+Last attack
+Last target
+Enemy
+New target system
+Set arm
+Disarm
+Arm
+Set dress
+Undress
+Dress
+Main chat
+Yell
+Whisper
+Emote
+Broadcast
+Party chat
+Guild chat
+Alliance chat
+Original skill
+Last skill
+Original menu
+Any menu
+Set wait time
+Original gump
+Any gump
+Select or waiting gump
+Type
+Type Color
+Type Ground
+Type Color Ground
+Last object
+Self
+Set new target
+Friend
+Type+Color
+Type on ground
+Type+Color on ground
+In original container
+In last container
+In backpack
+Handling
+Show all scripts
+Pause scripts on disconnect
+Sort scripts in lists
+Script file path
+Scripts from folder
+Show running scripts gump
+Editor
+Autoreload scripts
+Start script in\ndebug mode
+Help
+Select a script to Play, Pause, or Stop
+Start selected script
+Pause/resume selected running script
+Stop selected running script
+Reload current script file
+<html><head/><body><p>Reload current script file and restart all scripts</p></body></html>
+Save current script (Ctrl+S)
+Save current script, and restart the selected script from the drop-down menu (Ctrl+Alt+S)
+<html><head/><body><p>Wrap text lines in the script editor</p></body></html>
+qsdb>
+Qt Script Debugger
+Loaded Scripts
+Breakpoints
+Location
+Condition
+Ignore-count
+Stack
+Level
+Name
+Locals
+Console
+Error Log
+Debug Output
+Debug
+View
+Continue
+Shift+F5
+Interrupt
+Step Into
+Step Over
+Shift+F11
+Step Out
+Ctrl+F10
+Run to Cursor
+Run to New Script
+Toggle Breakpoint
+Clear Debug Output
+Clear Error Log
+Clear Console
+Ctrl+F
+Find &Next
+Shift+F3
+Find &Previous
+Ctrl+G
+Go to Line
+Find in Script
+Auto-reload scripts on Save
+<html><head/><body><p>Sort the scripts in the drop-down list, in alphabetical order</p></body></html>
+<html><head/><body><p>Show all scripts in the drop-down list.</p><p>If this option is turned-off, the list will only show scripts without arguments.</p></body></html>
+<html><head/><body><p>All scripts will be paused (or terminated) if client was disconnected from a server.</p></body></html>
+Show a gump in-game that displays the current running scripts
+<html><head/><body><p>Running scripts list.</p><p>Double click to navigate to selected script in the editor.</p></body></html>
+<html><head/><body><p>Open a script file.</p></body></html>
+<html><head/><body><p>Save current script to file.</p></body></html>
+<html><head/><body><p>Create new script file.</p></body></html>
+<html><head/><body><p>Select a scripts folder.</p></body></html>
+Select scripts directory
+Unequip all
+Unequip before equip
+Use double click for equip items
+Clear set items
+Equip selected set
+Clear hands before cast
+Apply weapon and shield to set
+Apply armor to set
+Always equip (older clients)
+Party
+Shop
+Organizer
+Autoloot
+Scavenger
+<html><head/><body><p>List of equipment sets.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Unequip items in from the layer (if already equipped) before equipping an item from the list</p></body></html>
+<html><head/><body><p>Use double click for equip items (for sphere servers).</p></body></html>
+<html><head/><body><p>Always equip the items (for old clients).</p></body></html>
+<html><head/><body><p>Unequip weapon before casts.</p></body></html>
+List of items in equipment sets.\nPress 'Delete' to remove selected.
+Add item to set from target
+<html><head/><body><p>Equip selected dress set in the list.</p></body></html>
+<html><head/><body><p>Unequip all items from a player.</p></body></html>
+<html><head/><body><p>Remember weapon and shield for selected dress set.</p></body></html>
+<html><head/><body><p>Remember equipment (except weapon and shield) for selected dress set.</p></body></html>
+<html><head/><body><p>Creal all items from selected dress set.</p></body></html>
+Auto accept all invities
+Auto accept invities from\nfriends
+Auto decline all invities
+Auto decline invities from\nenemies
+<html><head/><body><p>List of player to auto accept their party invites.</p><p>Double click to rename.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Auto accept all received party invites from all players.</p></body></html>
+<html><head/><body><p>Auto accept all received party invites from palyers in a friend list.</p></body></html>
+<html><head/><body><p>Auto decline all received party invites from all players.</p></body></html>
+<html><head/><body><p>Auto decline all received party invites from palyers in a enemies list.</p></body></html>
+<html><head/><body><p>List of player to auto decline party invites.</p><p>Double click to rename.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Add new Player to auto decline</p></body></html>
+<html><head/><body><p>Edit selected player from the Decline list</p></body></html>
+<html><head/><body><p>Remove selected player from the Decline list</p></body></html>
+<html><head/><body><p>Edit the selected player in the list</p></body></html>
+<html><head/><body><p>Edit the selected player from the Accept list</p></body></html>
+<html><head/><body><p>Add new Player to auto accept</p></body></html>
+Member name:
+Edit party autoaccept
+Edit party autodecline
+Are you sure you want to delete the auto decline player '0x00000000 New object'?
+Question
+Are you sure you want to delete the auto accept player '0x00000000 New object'?
+Show shopping progress bar
+Auto buy list:
+New shop list
+Auto sell list:
+Buy restock
+Vendor Name
+Edit shop list items
+<html><head/><body><p>Shopping list profiles.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Create new a shop list.</p></body></html>
+<html><head/><body><p>Copy selected shop list.</p></body></html>
+<html><head/><body><p>Edit selected shop list.</p></body></html>
+<html><head/><body><p>Remvoe selected shop list.</p></body></html>
+<html><head/><body><p>Vendor name for say buy/sell.</p></body></html>
+<html><head/><body><p>Buy selected shop list.</p></body></html>
+<html><head/><body><p>Buy in restock mode selected shop list.</p></body></html>
+Sell selected shop list.
+<html><head/><body><p>Automatically buy from the selected shop list.</p></body></html>
+<html><head/><body><p>Auto buy shop list name.</p></body></html>
+<html><head/><body><p>Automatically sell from the selected shop list.</p></body></html>
+<html><head/><body><p>Auto sell shop list name.</p></body></html>
+<html><head/><body><p>Show shopping progress dialog.</p></body></html>
+<html><head/><body><p>Maximum count of item stacks in the shop list.</p></body></html>
+<html><head/><body><p>Maximum total sell price. Sell agent will stop if this price is reached</p></body></html>
+<html><head/><body><p>Shop delay for one item in list.</p><p>The total value of shop delay is calculated on the basis of the number of items for purchase/sold (only those that are actually bought/sold) multiplied by this value.</p></body></html>
+<html><head/><body><p>The wait time for the shop list to open.</p><p>If the list does not appear in the specified time, the hook is canceled.</p></body></html>
+<html><head/><body><p>The wait time for the appearance of the shop list.</p><p>If the list does not appear in the specified time, the hook is canceled.</p></body></html>
+<html><head/><body><p>Maximum total sell price.</p><p>0 - unlimited.</p></body></html>
+<html><head/><body><p>Maximum count of item stacks in the shop list.</p><p>0 - unlimited.</p></body></html>
+Containers
+Restock
+Stack items
+Ignore Lists
+Start
+<html><head/><body><p>List of available organizers.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+Find Lists.  Go to the Lists->Find tab to edit these
+Object serial or alias from Lists/Objects to search items and move it from this container
+Object serial or alias from Lists/Objects to move found items in to this container
+Use restock mode.\nFor correct restock mode you need to specify 'Count' field for items in selected FindList.
+<html><head/><body><p>Stack items to one stack.</p></body></html>
+Set container 'To' from target
+Set container 'From' from target
+Start or stop current selected Organizer in the list
+<html><head/><body><p>Remove selected organizer.</p></body></html>
+<html><head/><body><p>Rename selected organizer.</p></body></html>
+<html><head/><body><p>Create new organizer.</p></body></html>
+Edit orgalizer list
+Find lists:
+Ignore lists:
+Loot bag:
+Check weight limit
+Check LOS
+<html><head/><body><p>List of saved autoloots.</p><p>Double click to rename selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Check corpse in LOS when looting.</p></body></html>
+<html><head/><body><p>Run selected autoloot.</p></body></html>
+<html><head/><body><p>Remove selected autollot.</p></body></html>
+<html><head/><body><p>Rename selected autollot.</p></body></html>
+<html><head/><body><p>Create new autoloot.</p></body></html>
+Loot bag
+Ignore lists
+Find lists
+<html><head/><body><p>List of saved Scavenger profiles.</p><p>Double click to rename.</p><p>Press 'Delete' to remove selected.</p></body></html>
+See Lists->Find to edit find lists
+The lootbag where scavenged object will be stored
+<html><head/><body><p>Run selected scavenger</p></body></html>
+Base
+Real
+Delta
+Cap
+Copy selected to clipboard
+Reset skills delta
+Copy all to clipboard
+Apply
+<html><head/><body><p>Skills list.</p></body></html>
+<html><head/><body><p>Apply all skills state.</p></body></html>
+<html><head/><body><p>Up/Down/Lock state for all skills.</p></body></html>
+<html><head/><body><p>Copy information about only selected skill to clipboard.</p></body></html>
+<html><head/><body><p>Copy all skills information to clipboard.</p></body></html>
+<html><head/><body><p>Reset delta for all skills.</p></body></html>
+Text replaces
+Sound
+Blind zones
+Speech
+<html><head/><body><p>Create new speech filter item.</p></body></html>
+Edit filter speech
+Full match
+<html><head/><body><p>List of text replaces.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+<html><head/><body><p>Create new text replace.</p></body></html>
+Mode:
+Original text:
+Serials:
+Replace text:
+Edit filter replaces
+All
+System to overhead
+RegExp replaces
+ASCII to Unicode
+Block message
+<html><head/><body><p>Original text for search.</p></body></html>
+<html><head/><body><p>Text for replace.</p></body></html>
+<html><head/><body><p>Text type for search.</p></body></html>
+<html><head/><body><p>Check text owner. Can be enumerated with |</p></body></html>
+<html><head/><body><p>Extended search mode.</p></body></html>
+<html><head/><body><p>Full match text or search specified text part.</p></body></html>
+<html><head/><body><p>Move replaced system messages to player overhead.</p></body></html>
+Allow sounds only in area
+End Y
+Start Y
+End X
+Start X
+Set current
+<html><head/><body><p>List of sound filters.</p><p>Double click to edit selected item.</p><p>Press 'Delete' to remove selected.</p></body></html>
+Sound name:
+Index:
+Edit sound filter
+Are you sure you want to delete the sound filter '0 // New sound'?
+0 - Felucca, 1 - Trammel, 2 - Ilshenar\n3 - Malas, 4 - Tokuno, 5 - TerMur
+New blind zone dialog
+Map (facet) index
+Enter profile name
+Minimum
+Medium
+Custom items
+Statusbar middle
+Abyss ability item counter
+name
+server
+Item name:
+Edit display item
+Draw characters status in the world
+Changing trees to stumps
+Marking cave tiles
+No vegetation
+No fields animation
+Colored characters state
+Change fields to tiles
+Draw aura
+No draw roofs
+Boxhack
+Available dark nights
+Available object handles
+Pull statusbars from area
+New transparent foliages
+Clearing the way
+Auto open doors
+Auto follow
+Highlight spell areas
+Full static transparency
+Replace graphic
+World map gump
+Gridded containers
+Out of range statusbars
+Enable effect lights
+Corpses autoopen
+Sound filter
+Light filter
+Weather filter
+Season filter
+No death screen
+Reserved
+Tracker
+Looped macros
+Fast rotation
+Recurse search
+Autostart
+Ignore staminacheck
+Party agent
+Shop agent
+Tray icon
+Sound echo
+Animation echo
+Effect echo
+Map echo
+Speech filter
+Text replace
+Reconnector
+Recount containers
+Damage echo
+Information
+Text window
+Containers search
+Ground search
+Resend
+Journal
+Rename mounts
+Hide
+Move items
+Morph
+Emote actions
+Find/Ignore types
+Find arrays
+Client options
+Corpse search
+Extended menu
+Buffs
+Trading
+Friend list
+Enemy list
+Font color
+Extended target tile
+Removed objects position
+Extended gumps
+Objects property
+Character profile
+Prompts
+Statusbars control
+Log out
+Timers
+Gumps handling
+Tile handling
+HTTP requests
+Sockets
+Echo Sounds
+Echo Animations
+Echo Effects
+Echo Journal
+Echo Damage
+Echo Global Chat
+R'World
+loveboom
+loveboom2
+Black
+TrueUO
+On/Off hotkeys
+Common
+Animal control
+Single
+Vendor control
+One
+Slow
+Full
+Information inspectors
+Orion map
+Actions
+Moving items
+Say
+Flying
+Mount
+Show names
+Use object
+Use potion
+Use wand
+Combat
+WarMode
+Bandage
+Sallos targets
+Abilities
+Primary
+Secondary
+Targets
+On object
+On ground
+New target system set
+Add or remove
+Set
+Spells
+Last
+Invoke virtue
+No selected plugin!
+No selected plugin
+Configuration saved
+An instance of the application is already running!

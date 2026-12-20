@@ -1,0 +1,757 @@
+Lock moving/closing the combat book gump	锁定战斗技能书的移动/关闭
+Double click to maximize book gump	双击最大化技能书界面
+Show/hide configuration	显示/隐藏配置
+ Normal 	 普通 
+ Yell 	 喊叫 
+ Whisper 	 私聊 
+ Emote 	 动作 
+ Command 	 命令 
+ Broadcast 	 广播 
+ Party 	 队伍 
+ Guild 	 公会 
+ Alliance 	 联盟 
+ Chat 	 聊天 
+Show full mode names	显示完整模式名称
+Lock moving/closing the container gump	锁定容器界面的移动/关闭
+Search name/property	搜索名称/属性
+Resize the gridded container gump	调整网格容器界面大小
+Switch to original container gump	切换到原始容器界面
+Double click to maximize container gump	双击最大化容器界面
+Minimize the container gump	最小化容器界面
+Switch to gridded container gump	切换到网格容器界面
+Backpack	背包
+Facet:	位面：
+Current map	当前地图
+Map to display	要显示的地图
+Scale:	比例：
+World map scale to display	世界地图显示比例
+Follow	跟随
+Follow the character	跟随角色
+Character to follow on the world map	在世界地图上跟随的角色
+Player	玩家
+------Party Members------	------队伍成员------
+-------Guild Members-------	-------公会成员-------
+Walk to on double-click +	双击时走过去 +
+Don't use	不使用
+Modifier for fast movement on the world map by double click	世界地图双击快速移动的修饰键
+Rotate the map	旋转地图
+Display coordinates	显示坐标
+Display NESW	显示东南西北
+Show last corpse	显示最近的尸体
+Display last player's corpse	显示最近玩家的尸体
+Mark dead mobiles	标记死亡角色
+Mark dead mobiles as cross	用十字标记死亡角色
+Borderless gump	无边框界面
+Show at login	登录时显示
+Automatically open world map gump on login	登录时自动打开世界地图
+Show markers	显示标记
+Show markers on the map	在地图上显示标记
+Markers name font:	标记名称字体：
+This font	此字体
+World map markets name font	世界地图标记名称字体
+Add marker	添加标记
+Edit selected marker	编辑选中的标记
+Open markers dialog	打开标记对话框
+Show location	显示位置
+Walk to location	走到该位置
+GM go to location	GM 传送到该位置
+Open configuration	打开配置
+Close world map	关闭世界地图
+Show Sallos runes if pressed:	按住以下键时显示 Sallos 符文：
+Always	总是
+Modifier for show Sallos client runes	显示 Sallos 客户端符文的修饰键
+Recall to rune by double-click	双击召回符文
+Recall to rune by double-click on it	双击符文将其召回
+Move bar up	上移条
+Move bar down	下移条
+Remove bar	移除条
+Apply changes	应用更改
+Set default hotkeys	设置默认快捷键
+Apply changes and close the gump	应用更改并关闭界面
+Clear hotkey	清除快捷键
+Lock moving/closing the counter gump	锁定计数器界面的移动/关闭
+Resize the counter gump	调整计数器界面大小
+Show extended mode	显示扩展模式
+Hide extended mode	隐藏扩展模式
+Icons size	图标大小
+Counter items font	计数器物品字体
+Use big (x3 icon width) or small statusbar icon	使用大（3倍图标宽度）或小状态栏图标
+Use mini view of counter gump	使用计数器界面的迷你视图
+Change pants color	更改裤子颜色
+Walls	墙
+Doors	门
+Floors	地板
+Stairs	楼梯
+Roofs	屋顶
+Miscellaneous	杂项
+System Menu	系统菜单
+Cost	成本
+To Category	到分类
+Window Toggle	窗口切换
+Lower Roof Placement Level	降低屋顶放置层级
+Raise Roof Placement Level	升高屋顶放置层级
+Current Roof Placement Level	当前屋顶放置层级
+Store design in progress in a back up buffer, but do not finalize design.	将进行中的设计存入备份缓冲区，但不完成设计。
+Backup	备份
+Restore your design in progress to a design you have previously backed up.	将进行中的设计恢复为之前备份的设计。
+Restore	恢复
+Synchronize design state with server.	与服务器同步设计状态。
+Synch	同步
+Clear all changes, returning your design in progress to a blank foundation.	清除所有更改，将进行中的设计恢复为空白地基。
+Clear	清除
+Save existing changes and finalize design.	保存现有更改并完成设计。
+Commit	提交
+Revert your design in progress to match your currently visible, finalized design.	将进行中的设计还原为当前可见的已完成设计。
+Revert	还原
+Erase	擦除
+Eyedropper Tool	吸管工具
+Store 1 Visibility	存储 1 可见性
+Go To Story 1	转到楼层 1
+Store 2 Visibility	存储 2 可见性
+Go To Story 2	转到楼层 2
+Store 3 Visibility	存储 3 可见性
+Go To Story 3	转到楼层 3
+Store 4 Visibility	存储 4 可见性
+Go To Story 4	转到楼层 4
+Previous Page	上一页
+Next Page	下一页
+Lock moving the gump	锁定界面移动
+Counter item type	计数器物品类型
+Game item	游戏物品
+Status bar	状态栏
+Hits/Max Hits	生命/最大生命
+Hits %	生命 %
+Mana/Max Mana	魔力/最大魔力
+Mana %	魔力 %
+Stam/Max Stam	体力/最大体力
+Stam %	体力 %
+Weight/Max Weight	重量/最大重量
+Weight %	重量 %
+Armor	护甲
+Gold	金币
+Tithing points	奉献点数
+Luck	幸运
+Select graphic/color from target in game	从游戏中的目标选择图形/颜色
+Save counter item	保存计数器物品
+Remove counter item	移除计数器物品
+Color for minimum value	最小值颜色
+Increase/decrease minimum value	增加/减少最小值
+Color for middle value	中间值颜色
+Increase/decrease middle value	增加/减少中间值
+Color for normal value	正常值颜色
+Select an item to obtain graphic and color...	选择一个物品以获取图形和颜色...
+You must choose the section of menu.	你必须选择菜单的一个部分。
+Show on startup	启动时显示
+Show this gump after entering in the game world	进入游戏世界后显示此界面
+Lock moving/closing the journal gump	锁定日志界面的移动/关闭
+Minimize the journal gump	最小化日志界面
+Start resizing for journal gump	开始调整日志界面大小
+Double click to maximize journal gump	双击最大化日志界面
+Reset scroller position	重置滚动条位置
+Options	选项
+Show/hide system messages	显示/隐藏系统消息
+Show/hide names	显示/隐藏名字
+Show/hide casts	显示/隐藏施法
+Show/hide speech messages	显示/隐藏对话消息
+Show/hide client messages	显示/隐藏客户端消息
+Show/hide party messages	显示/隐藏队伍消息
+Show/hide guild messages	显示/隐藏公会消息
+Show/hide alliance messages	显示/隐藏联盟消息
+Increase/decrease journal max range	增加/减少日志最大范围
+Hide out of range messages	隐藏超出范围的消息
+Lock moving/closing the menubar gump	锁定菜单栏界面的移动/关闭
+Global chat is not implemented.	全局聊天尚未实现。
+Default	默认
+Default display mode (mobiles + corpses + items	默认显示模式（角色 + 尸体 + 物品
+Mobiles Only	仅角色
+Display only mobiles	仅显示角色
+Items Only	仅物品
+Display only items	仅显示物品
+Mobiles + Corpses	角色 + 尸体
+Display mobiles and corpses (without items)	显示角色和尸体（不含物品）
+Items + Corpses	物品 + 尸体
+Display items and corpses (without mobiles)	显示物品和尸体（不含角色）
+Humans + Corpses	人形 + 尸体
+Display only human-body mobiles and corpses (without monsters and items)	仅显示人形角色和尸体（不含怪物和物品）
+Humans Only	仅人形
+Display only human-body mobiles	仅显示人形角色
+Custom	自定义
+Display customized by user	按用户自定义显示
+All notoriety	所有声望
+Filter:	筛选：
+See the 'Sound and Music' configuration page	查看“声音与音乐”配置页
+See the 'Orion' configuration page	查看“Orion”配置页
+See the 'Language' configuration page	查看“语言”配置页
+See the 'Chat' configuration page	查看“聊天”配置页
+See the 'Macro' configuration page	查看“宏”配置页
+See the 'Interface' configuration page	查看“界面”配置页
+See the 'Display' configuration page	查看“显示”配置页
+See the 'Reputation System' configuration page	查看“声望系统”配置页
+See the 'Miscellaneous' configuration page	查看“杂项”配置页
+Cancel changes and close the configuration gump	取消更改并关闭配置界面
+Apply changes on current page	应用当前页的更改
+Set default values on current page	将当前页恢复默认值
+Apply changes on current page and close the configuration gump	应用当前页的更改并关闭配置界面
+Sound and Music	声音与音乐
+These settings affect the sound and music you will hear while playing Ultima Online.	这些设置影响你在游玩《网络创世纪》时听到的声音和音乐。
+Sound options	声音选项
+Sound on/off	声音 开/关
+On/off sound effects	开启/关闭音效
+Sound volume	声音音量
+Sound effects volume value	音效音量值
+Music options	音乐选项
+Music on/off	音乐 开/关
+On/off music	开启/关闭音乐
+Music volume	音乐音量
+Music volume value	音乐音量值
+Play combat music	播放战斗音乐
+On/off combat music in war mode	在战斗模式下开启/关闭战斗音乐
+Sound filters	声音过滤器
+Play footstep sounds	播放脚步声
+Fast on mount	骑乘时加快
+On/off footstep sound effects	开启/关闭脚步音效
+When riding at a gallop, the sounds of steps are fast	骑马疾驰时，脚步声会加快
+Calculate footstep sounds by tile under character	根据角色脚下地形计算脚步声
+Calculation of footstep sounds depending on the tiles under the character	根据角色脚下的地形来计算脚步声
+Footsteps sound volume:	脚步声音量：
+My footsteps sound volume:	我的脚步声音量：
+Footsteps sound effects volume value	脚步音效音量值
+My footsteps sound effects volume value	我的脚步音效音量值
+Play sounds in background	在后台播放声音
+On/off sound while game is in background	游戏处于后台时开启/关闭声音
+Disable Bard music	禁用吟游诗人音乐
+Disable crafting sounds	禁用制作音效
+Disable Spirit speak	禁用灵言术音效
+Disable pack sounds	禁用背包音效
+Disable various animal sounds	禁用各种动物音效
+Disable various monster sounds	禁用各种怪物音效
+Stun sounds	眩晕音效
+Share stun in party	在队伍中共享眩晕
+Play sound when you are a stunned	当被眩晕时播放音效
+Send messages in the party chat when you stun someone	当你眩晕他人时在队伍聊天中发送消息
+Orion's configuration	Orion 配置
+These settings configure the Orion UO Client.	这些设置用于配置 Orion UO 客户端。
+Display and configuration options	显示与配置选项
+No debug	无调试
+Original client work	原始客户端工作方式
+FPS only	仅显示 FPS
+Show only FPS and game window scaling on screen	在屏幕上仅显示 FPS 和游戏窗口缩放
+Debugging	调试模式
+Show debugging information in game window and highlight the land/static tiles	在游戏窗口中显示调试信息并高亮地表/静态图块
+Open profiles gump	打开配置文件界面
+Open global gumps configuration	打开全局界面配置
+Open control hotkeys gump	打开控制快捷键界面
+FPS rate:	FPS 帧率：
+Use V-Sync	使用垂直同步
+Orion's FPS value	Orion 的 FPS 数值
+Use vertical sync for rendering frames	渲染帧时使用垂直同步
+Reduce FPS when Orion window is inactive	当 Orion 窗口未激活时降低 FPS
+Reduce FPS when Orion's window is inactive	当 Orion 窗口未激活时降低 FPS
+Use scaling in game window (Ctrl + Mid mouse) (BETA!)	游戏窗口内缩放（Ctrl + 鼠标中键）（测试版！）
+Use Ctrl + Middle mouse for scaling the game window	使用 Ctrl + 鼠标中键缩放游戏窗口
+Animation options	动画选项
+Characters animation delay (ms):	角色动画延迟（毫秒）：
+Increase/decrease characters animation frame rate	增加/减少角色动画帧率
+Standard items animation delay	标准物品动画延迟
+Original items animation frame rate	原始物品动画帧率
+Standard effects moving speed	标准特效移动速度
+Use original UO client formula to determine effects moving speed	使用原始 UO 客户端公式决定特效移动速度
+Sallos effects moving speed	Sallos 特效移动速度
+Use Sallos client formula to determine effects moving speed	使用 Sallos 客户端公式决定特效移动速度
+Flying animation	飞行动画
+Enable gargoyles flying animation	启用石像鬼飞行动画
+Draw characters shadows	绘制角色阴影
+Server animation priority over walking	服务器动画优先于行走
+Character's status in world options	世界中角色状态选项
+Draw character's status in game window	在游戏窗口中绘制角色状态
+For humanoids only	仅人形角色
+Draw status in the world only for humanoids (humans, elfs, gargoyles)	仅在世界中为人形角色（人类、精灵、石像鬼）绘制状态
+Friends	好友
+Draw status in the world for friends	在世界中为好友绘制状态
+Enemies	敌人
+Draw status in the world for enemies	在世界中为敌人绘制状态
+Use custom charlist for statusbars. Open editor:	使用自定义角色列表显示状态栏。打开编辑器：
+Display statusbars only for the specified list of characters.	仅为指定角色列表显示状态栏。
+Open editor	打开编辑器
+Above character (Text)	角色上方（文字）
+Draw character's status (text) in the game window above characters	在游戏窗口中角色上方绘制状态（文字）
+Under character (Line)	角色下方（线条）
+Draw character's status (line) in the game window under characters	在游戏窗口中角色下方绘制状态（线条）
+Always draw character's status in the game window	始终在游戏窗口中绘制角色状态
+HP <> MaxHP	生命 <> 最大生命
+Draw character's status in the game window if hits is not equals max hits	当生命值不等于最大生命值时在游戏窗口绘制角色状态
+HP lower %	生命低于 %
+Draw character's status in the game window if hits lower value	当生命值低于设定值时在游戏窗口绘制角色状态
+Open select notoriety gump for select the necessary notoriety for status	打开声望选择界面以选择状态所需的声望
+Fix statusbar update for OSI	修复 OSI 的状态栏更新
+Fix statusbar auto update for OSI	修复 OSI 的状态栏自动更新
+Mobile effects options	角色特效选项
+Hidden characters display mode:	隐藏角色显示模式：
+Original	原始
+Default hidden characters	默认隐藏角色
+With alpha-blending, alpha:	使用半透明混合，透明度：
+Hidden characters drawn with alpha-blending	隐藏角色以半透明混合绘制
+Value of alpha channel for using in hidden mode	隐藏模式下使用的透明度通道值
+With spectral color	使用幽灵色
+Hidden characters drawn with spectral color	隐藏角色以幽灵色绘制
+With special spectral color	使用特殊幽灵色
+Hidden characters drawn with special spectral color	隐藏角色以特殊幽灵色绘制
+Change hidden characters mode only for your person	仅对自己的角色更改隐藏显示模式
+Colorize characters by state	按状态为角色着色
+Colorize poisoned or paralyzed characters in the world	在世界中为中毒或麻痹的角色着色
+Draw aura under characters mode:	角色脚下光环模式：
+Never	从不
+Disable the aura under characters	禁用角色脚下光环
+Only in war mode	仅在战斗模式
+Draw aura under characters only if your person in war mode	仅当自己的角色处于战斗模式时绘制脚下光环
+Always draw aura under characters	始终绘制角色脚下光环
+Draw aura only if Ctrl pressed	仅在按下 Ctrl 时绘制光环
+Draw aura under characters only if Ctrl pressed	仅当按下 Ctrl 时绘制角色脚下光环
+Open select notoriety gump for select the necessary notoriety for aura	打开声望选择界面以选择光环所需的声望
+Draw smart last target indicator	绘制智能最后目标指示器
+Draw smart last target indicator when targeting, highlighted by target type	指定目标时绘制智能最后目标指示器，按目标类型高亮
+Draw friend indicator	绘制好友指示器
+Draw friend indicator above friends (from assistant)	在好友上方绘制指示器（来自助手）
+Draw enemy indicator	绘制敌人指示器
+Draw enemy indicator above enemies (from assistant)	在敌人上方绘制指示器（来自助手）
+Draw indicators by notoriety color	按声望颜色绘制指示器
+Map/items patches options	地图/物品补丁选项
+Change trees to stumps	将树改为树桩
+Change trees to stumps and hide leaves	将树改为树桩并隐藏树叶
+Marking cave tiles	标记洞穴图块
+Marking cave tiles to grid	将洞穴图块标记为网格
+Marking land tiles	标记地表图块
+Marking land tiles to grid	将地表图块标记为网格
+Marking tiles color	标记图块颜色
+Hide vegetation	隐藏植被
+Hide vegetation static objects	隐藏植被静态物体
+No fields animation	禁用力场动画
+Disable the field animation	禁用力场动画
+Change animated fields to tiles	将动态力场改为图块
+Replace animated fields images to tiles	将动态力场图像替换为图块
+No draw roofs	不绘制屋顶
+Draw items shadows	绘制物品阴影
+Use max draw Z offset:	使用最大绘制 Z 偏移：
+Use custom max draw Z offset (or the current calculated one if it is less than the custom one)	使用自定义最大绘制 Z 偏移（若当前计算值更小则使用当前值）
+Target options	目标选项
+Disable new targeting system	禁用新目标系统
+Disable/enable the new target system	禁用/启用新目标系统
+Cancel new target system target on Shift+Esc only	仅在 Shift+Esc 时取消新目标系统的目标
+Select new target system object by statusbar double-click	双击状态栏选择新目标系统的对象
+Highlight target by type (neutral, harmful, helpful)	按类型高亮目标（中立、有害、有益）
+No send targets to invalid statusbars	不向无效状态栏发送目标
+Don't send target on statusbar click if statusbar's owner has disappeared from the screen	若状态栏所有者已从屏幕消失，点击状态栏时不发送目标
+Show target range	显示目标范围
+Display range to tile under cursor, if the cursor is in the game window	若光标位于游戏窗口内，显示到光标下图块的距离
+Show spell on target	在目标上显示法术
+Display mini spell icon if you have a target from the spell	若对法术有目标，显示迷你法术图标
+Highlight area for spell targets	高亮法术目标区域
+Open spells area configuration	打开法术区域配置
+Configure	配置
+Journal and text options	日志与文本选项
+Set the font for speech	设置对话字体
+Speech font	对话字体
+Change ingame speech fonts	更改游戏内对话字体
+Change ingame speech fonts for this font	将此字体用于游戏内对话字体
+Chat need press 'Enter' to activate it.	聊天需要按“Enter”来激活。
+Activate chat after 'Enter' pressing	按下“Enter”后激活聊天
+Show console entry mode under game window	在游戏窗口下方显示控制台输入模式
+Show console entry mode under game window.	在游戏窗口下方显示控制台输入模式。
+Combine the same system messages	合并相同的系统消息
+Highlight game console	高亮游戏控制台
+Highlight player input console.	高亮玩家输入控制台。
+Set the font for journal	设置日志字体
+Journal font	日志字体
+Convert journal ASCII->Unicode	将日志 ASCII 转换为 Unicode
+Convert ASCII journal messajes to Unicode	将 ASCII 日志消息转换为 Unicode
+Show time in journal gump	在日志界面显示时间
+Show time in journal gump (per message)	在日志界面显示时间（每条消息）
+Enable legible journal	启用易读日志
+Legible messages in journal	日志中的易读消息
+Save journal to file	将日志保存到文件
+Save journal text to file Orion/Journal/journal_[serial].txt	将日志文本保存到文件 Orion/Journal/journal_[serial].txt
+Set the font for system	设置系统字体
+System font	系统字体
+Convert system ASCII->Unicode	将系统 ASCII 转换为 Unicode
+Convert ASCII system messages to Unicode	将 ASCII 系统消息转换为 Unicode
+Unlock system messages gump	解锁系统消息界面
+Free move and resize for system messagea gump.	系统消息界面可自由移动和调整大小。
+Other options	其他选项
+Smooth objects rendering	平滑物体渲染
+New draw objects (static/game) will displaying more smoothly	新绘制的物体（静态/游戏）将显示得更平滑
+Smooth remove object's text	平滑移除物体文字
+Text objects will fade more smoothly	文字物体将更平滑地淡出
+Draw helmets on shroud in the world	在世界中绘制斗篷上的头盔
+Draw helmets on shrouds in the world	在世界中绘制斗篷上的头盔
+Process mouse clicks without focus	无焦点时处理鼠标点击
+Process all mouse clicks when Orion window is not focused	当 Orion 窗口未聚焦时处理所有鼠标点击
+Easy grab	轻松抓取
+Press mouse in the game window and move it for grab first hovered statusbar/item (like <i>Sallos</i>)	在游戏窗口按住鼠标并移动，以抓取第一个悬停的状态栏/物品（类似 <i>Sallos</i>）
+New transparent for foliage	新的植被透明方式
+Use Orion tree crown transparency system	使用 Orion 树冠透明系统
+Dont turn to combatant	不自动转向战斗目标
+Check ping in game, timer in seconds:	在游戏中检查延迟，计时器（秒）：
+Send ping requests in game	在游戏中发送延迟请求
+Delay between ping requests	延迟请求之间的间隔
+Move game window content:	移动游戏窗口内容：
+No move	不移动
+Middle + Ctrl pressed	中键 + Ctrl
+Middle + Shift pressed	中键 + Shift
+Middle + Alt pressed	中键 + Alt
+Right + Ctrl pressed	右键 + Ctrl
+Right + Shift pressed	右键 + Shift
+Right + Alt pressed	右键 + Alt
+Screenshots format:   area:	截图格式：   区域：
+Full screen	全屏
+Full window	整个窗口
+Content only	仅内容
+Game window only	仅游戏窗口
+Screenshot mode	截图模式
+Show message	显示消息
+Show 'Screenshot saved to...' message	显示“截图已保存到...”消息
+BMP	BMP 格式
+Save screen shots in BMP format	以 BMP 格式保存截图
+PNG	PNG 格式
+Save screen shots in PNG format	以 PNG 格式保存截图
+TIFF	TIFF 格式
+Save screen shots in TIFF format	以 TIFF 格式保存截图
+JPEG	JPEG 格式
+Save screen shots in JPEG format	以 JPEG 格式保存截图
+Set screenshots path	设置截图路径
+Save screenshot on see death of:   max distance:	看到以下对象死亡时截图：   最大距离：
+Maximum distance to take a screenshot of death	死亡截图的最大距离
+Self	自己
+Automatically saves a screenshot on see death for self	看到自己死亡时自动截图
+Humans	人类
+Automatically saves a screenshot on see death of humans	看到人类死亡时自动截图
+Elves	精灵
+Automatically saves a screenshot on see death of elves	看到精灵死亡时自动截图
+Gargoyles	石像鬼
+Automatically saves a screenshot on see death of gargoyles	看到石像鬼死亡时自动截图
+Others	其他
+Automatically saves a screenshot on see death of non-humanoid characters	看到非人形角色死亡时自动截图
+Language	语言
+The language you use when playing UO is obtained from your Operating System settings.	你游玩 UO 时使用的语言取自操作系统设置。
+Use Tool-tips	使用工具提示
+Use the tooltips	使用工具提示
+Delay before Tool-tip appears	工具提示出现前的延迟
+Delay before tooltip shown	工具提示显示前的延迟
+Scale Tooltip popup window	缩放工具提示弹出窗口
+Tooltip alpha value	工具提示透明度值
+Color of Tool-tip text	工具提示文字颜色
+Tooltips text color	工具提示文字颜色
+Font for Tool-tips	工具提示字体
+Open the selection font gump for select tooltips font	打开字体选择界面以选择工具提示字体
+Chat	聊天
+These settings affect the interface display for the chat system.	这些设置影响聊天系统的界面显示。
+Input text color	输入文字颜色
+Menu option color	菜单选项颜色
+Player color in member list	成员列表中的玩家颜色
+Chat text color	聊天文字颜色
+Player name without speaking privileges	无发言权限的玩家名字
+Muted text color	禁言文字颜色
+Channel moderator name	频道管理员名字
+Channel moderator text	频道管理员文字
+My name's color	我的名字颜色
+My text color	我的文字颜色
+System message color	系统消息颜色
+Text Output Background Color	文字输出背景色
+Text Input Background Color	文字输入背景色
+User List Background Color	用户列表背景色
+Conference List Background Color	会议列表背景色
+Command List Background Color	命令列表背景色
+Chat font	聊天字体
+Open the selection font gump for select chat font	打开字体选择界面以选择聊天字体
+Up in macro actions list	在宏动作列表中上移
+Down in macro actions list	在宏动作列表中下移
+Macro Options	宏选项
+Add a new macro	添加新宏
+Delete current macro	删除当前宏
+Seek to previous macro	跳到上一个宏
+Seek to next macro	跳到下一个宏
+Keystroke	按键
+Key for this macro	此宏的按键
+Macro running if only shift key pressed	仅按下 Shift 键时运行宏
+Macro running if only alt key pressed	仅按下 Alt 键时运行宏
+Macro running if only ctrl key pressed	仅按下 Ctrl 键时运行宏
+Actions	动作
+Interface	界面
+These options affect your interface.	这些选项影响你的界面。
+Walking and pathfinding options	行走与寻路选项
+Enable pathfinding with double-right-click	启用双击右键寻路
+Enable pathfinding in client	在客户端中启用寻路
+Hold shift for enable pathfinding	按住 Shift 启用寻路
+Shift + rights mouse click in game window for call pathfinding	在游戏窗口中 Shift + 鼠标右键调用寻路
+Your character will always run if this is checked	勾选后你的角色将始终奔跑
+Your character is always running	你的角色始终奔跑
+Block run while hidden	隐藏时禁止奔跑
+Forbids to run while the character is invisible	禁止角色隐形时奔跑
+Clearing the way, modifier:	清除道路，修饰键：
+Clear the path if a blocking game object is found	若发现阻挡的游戏物体则清除道路
+Ctrl pressed	按下 Ctrl
+Shift pressed	按下 Shift
+Alt pressed	按下 Alt
+Keyboard modifier for clearing the way.	清除道路的键盘修饰键。
+Drop in backpack	放入背包
+Drop blocking item in backpack/catch bag or on current player position in the world	将阻挡物品放入背包/收集袋或当前角色所在位置
+Auto open doors:	自动开门：
+Without target	无目标时
+If not hidden	未隐藏时
+Both	两者
+Automatically open doors in front of the movement of the character.	自动打开角色行进方向前方的门
+Smooth open doors	平滑开门
+Doors should open more smoothly (not all servers support this option).	门应更平滑地打开（并非所有服务器都支持此选项）。
+Double click for open doors	双击开门
+Use double click for opening doors or native packet.	使用双击或原生数据包开门
+Disable autowalking	禁用自动行走
+Disable following	禁用跟随
+Disable following on Alt+LMC.	禁用 Alt+鼠标左键跟随。
+Fast rotation speed (%)	快速旋转速度（%）
+Fast rotation speed	快速旋转速度
+Block walking on multi stairs in warmode	战斗模式下禁止在多段楼梯上行走
+Blocks attempts to steps up the stairs of houses in warmode	战斗模式下阻止尝试走上房屋楼梯
+Auto avoid obstacles	自动避开障碍
+Auto avoid obstacles when moving the character 	移动角色时自动避开障碍
+Interface options	界面选项
+Hold down TAB key for combat, instead of tapping it to toggle combat mode	按住 TAB 键进入战斗，而非轻按切换战斗模式
+Hold the tab for war mode	按住 Tab 进入战斗模式
+Gray out of range objects	超出范围的物体变灰
+Objects out of client's viewrane is grayed	超出客户端视野的物体变灰
+Hold shift for context menus	按住 Shift 显示上下文菜单
+Shift + mouse click on characters for call context menu	Shift + 鼠标点击角色调用上下文菜单
+Mouse scale:	鼠标缩放：
+Mouse scale	鼠标缩放
+Object handles options	物体手柄选项
+Object Handles	物体手柄
+Use objects handles in game window (pressing Ctrl + Shift)	在游戏窗口使用物体手柄（按 Ctrl + Shift）
+Object handles display mode:	物体手柄显示模式：
+Open custom object handles editor	打开自定义物体手柄编辑器
+Always for friends	始终对好友显示
+Object handles will always be shown for firends	物体手柄将始终对好友显示
+for enemies	对敌人
+Object handles will always be shown for enemies	物体手柄将始终对敌人显示
+Open select notoriety gump for select the necessary notoriety for Object Handles	打开声望选择界面以选择物体手柄所需的声望
+Object handles always display	物体手柄始终显示
+Object handles will always be shown with this option	启用此选项后物体手柄将始终显示
+Show hits on Object Handles	在物体手柄上显示生命值
+Show Object Handles mode gump	显示物体手柄模式界面
+Show extra gump for change Object Hangles display mode ingame.	显示额外界面以在游戏中更改物体手柄显示模式。
+Item properties options	物品属性选项
+Display item properties icon	显示物品属性图标
+Item properties display mode:	物品属性显示模式：
+At Icon	在图标处
+Display item properties at icon	在图标处显示物品属性
+Always Up	始终置顶
+Display item properties is always up	物品属性始终置顶显示
+Follow Mouse	跟随鼠标
+Display item properties following mouse	物品属性跟随鼠标显示
+Single Click	单击
+Display item properties by single click	单击显示物品属性
+Backpack and containers options	背包与容器选项
+Select character backpack style	选择角色背包样式
+Suede	麂皮
+Polar Bear	北极熊
+Ghoul Skin	食尸鬼皮
+Use gridded container gumps:	使用网格容器界面：
+Container gumps will be gridded	容器界面将以网格显示
+All	全部
+All container gumps will be gridded	所有容器界面将以网格显示
+Player's backpack gump will be gridded	玩家的背包界面将以网格显示
+Corpses	尸体
+Corpse gumps will be gridded	尸体界面将以网格显示
+Fixed item positions in grid	网格中物品位置固定
+Items will retain their positions in a grid	物品将在网格中保持其位置
+Colorize gridded container cells by property	按属性为网格容器单元格着色
+Colorize cells of gridded containers depending on item properties	根据物品属性为网格容器单元格着色
+Don't fix items position in containers	不固定容器中物品的位置
+Disable correction for items position in containers	禁用容器中物品位置的校正
+Loot from corpses mode:	从尸体拾取模式：
+Double click	双击
+Single click	单击
+Enable large container gumps	启用大型容器界面
+Show containers working rect	显示容器工作区域
+Cache search requests	缓存搜索请求
+Cache search requests for the search line in gridded containers/shop gumps	缓存网格容器/商店界面中搜索栏的搜索请求
+Display	显示
+These options affect your display, and adjusting some of them may improve your graphics performance.	这些选项影响你的显示效果，调整其中一些可能提升图形性能。
+Display options	显示选项
+Game play window size	游戏窗口大小
+Fit to window size	适应窗口大小
+Fit game window size to UO window size	使游戏窗口大小适应 UO 窗口大小
+Width for game window	游戏窗口宽度
+Height for game window	游戏窗口高度
+Adjust how long speech remains on screen	调整对话在屏幕上停留的时长
+Scale for text timer	文字计时器缩放
+Scale speech duration based on length	根据长度缩放对话持续时间
+Use timer scaling based on text lines count	根据文字行数使用计时器缩放
+Statusbars options	状态栏选项
+Old style maximized statusbar	旧式最大化状态栏
+Draw your maximized statusbar gump in old-style (low info gump, for clients >= 3.0.8d)	以旧式绘制最大化状态栏界面（低信息界面，适用于客户端 >= 3.0.8d）
+Original party statusbar gump	原始队伍状态栏界面
+Draw original minimized statusbar gump instead a party statusbar gump	绘制原始最小化状态栏界面而非队伍状态栏界面
+Use Sallos style statusbars	使用 Sallos 风格状态栏
+Style of statusbars as in Sallos client	状态栏样式与 Sallos 客户端一致
+Use original Sallos client statusbar gump	使用原始 Sallos 客户端状态栏界面
+Orion variant	Orion 变体
+Use Orion modification of Sallos client statusbar gump	使用 Orion 修改版 Sallos 客户端状态栏界面
+Remove statusbars without objects	移除无物体的状态栏
+Remove statusbars, whose objects have been removed	移除物体已被移除的状态栏
+Monsters only	仅怪物
+Remove statusbars, whose objects have been removed for monsters only	仅对怪物移除物体已被移除的状态栏
+Don't remove for party and friendly	不为队伍和好友移除
+Do not remove statusbars for party members and friendly characters	不移除队伍成员和友好角色的状态栏
+Animated hp/mp/st lines in statusbar gump	状态栏界面中的动画生命/魔力/体力条
+Hits/mana/staming lines in the statusbar gump will be updated with the animation playing	状态栏界面中的生命/魔力/体力条将随动画更新
+Save friendly statusbars on exit	退出时保存友好角色状态栏
+Save the statusbar of friendly creatures when exiting the UO	退出 UO 时保存友好生物的状态栏
+Abbreviated gold format in statusbar	状态栏中的缩写金币格式
+Abbreviated gold format in statusbar (1000, 14,63k, 523,7k, 3,14M, 13,6M)	状态栏中的缩写金币格式（1000、14,63k、523,7k、3,14M、13,6M）
+Pull statusbars from the area	从区域拉取状态栏
+Press mouse in the game window and move it for grab statusbars for creatures in selected area	在游戏窗口按住鼠标并移动，以抓取选定区域内生物的状态栏
+With condition:	带条件：
+Pull statusbars from the area only if selected key pressed	仅当按下选定键时从区域拉取状态栏
+Open select notoriety gump for select the necessary notoriety for statusbars pulling from the area	打开声望选择界面以选择从区域拉取状态栏所需的声望
+Pull from creature:	从生物拉取：
+Pull statusbars from all creatures	从所有生物拉取状态栏
+Humans only	仅人类
+Pull statusbars from humans only	仅从人类拉取状态栏
+Ignore humans	忽略人类
+Pull statusbars from all but humans	从除人类外的所有生物拉取状态栏
+Pull to position:	拉取到位置：
+Left	左
+Pull statusbars near the left of the game window scope	将状态栏拉到游戏窗口左侧附近
+Right	右
+Pull statusbars near the right of the game window scope	将状态栏拉到游戏窗口右侧附近
+Follow mouse	跟随鼠标
+Pull statusbars under mouse cursor	将状态栏拉到鼠标光标下
+Show statusbars group for party	显示队伍状态栏组
+Show statusbars group for friends	显示好友状态栏组
+Show statusbars group for enemies	显示敌人状态栏组
+Gump options	界面选项
+Lock gumps resizing +game window moving	锁定界面缩放 + 游戏窗口移动
+Always lock	始终锁定
+Allow to resize if keyboard modifier pressed.	按下键盘修饰键时允许缩放。
+Lock gumps moving	锁定界面移动
+Enable gump's locking	启用界面锁定
+Add paperdoll slots	添加装备栏插槽
+Scale images in slots	缩放插槽中的图像
+Scale images in paperdoll slots	缩放装备栏插槽中的图像
+Offset interface windows rather than perfectly stacking them	偏移界面窗口而非完全重叠
+Any opened gumps position calculated from previous gump or opened in right top angle of screen	任何打开的界面位置根据上一个界面计算，或打开在屏幕右上角
+Default interface windows offset x:	默认界面窗口偏移 x：
+Use corpse gumps offset:     x:	使用尸体界面偏移：     x：
+Use backpack gump offset:   x:	使用背包界面偏移：   x：
+Automatically arrange minimized windows	自动排列最小化窗口
+Auto arrange the gumps	自动排列界面
+Disable the Menu Bar	禁用菜单栏
+Hide/show the menubar gump	隐藏/显示菜单栏界面
+Cast spells by one click	单击施法
+Cast spells from icons by one mouse click (instead double click)	单击图标施法（而非双击）
+Contact with gumps only if pressed:	仅在按下以下键时操作界面：
+If this option is enabled, all actions with gumps will be performed only when the specified key is pressed	启用此选项后，仅当按下指定键时才可对界面执行操作
+Key for contact with gumps.	操作界面的按键。
+Only if mouse in game window	仅当鼠标位于游戏窗口内
+The selection of gumps is carried out with the 'Ctrl' key held down only if the mouse cursor is in the frame of the game window	仅当鼠标光标位于游戏窗口内时，才在按住“Ctrl”键的情况下选择界面
+If targeting	若正在指定目标
+The selection of gump is carried out with an active target (without key pressed)	在有活动目标时进行界面选择（无需按键）
+Show counter gump	显示计数器界面
+Always display the counter gump	始终显示计数器界面
+Save gump position cache for each character	为每个角色保存界面位置缓存
+Save gump position cache for each character at logout	退出时为每个角色保存界面位置缓存
+Show party invitation gump	显示队伍邀请界面
+Show party invitation gump (with OSI 30 sec timing for answer)	显示队伍邀请界面（带 OSI 30 秒应答计时）
+Show buffs timer	显示增益计时器
+Displays buff remaining time on the buff icons	在增益图标上显示增益剩余时间
+Separate buffs gump	分离增益界面
+Separate buffs gump to buffs (green) and debuffs (red)	将增益界面分为增益（绿）和减益（红）
+Colors options	颜色选项
+Speech color	对话颜色
+Speech text color	对话文字颜色
+Emote color	动作颜色
+Emote text color	动作文字颜色
+Party message color	队伍消息颜色
+Party messages text color	队伍消息文字颜色
+Chat channel message color	聊天频道消息颜色
+Chat channel messages text color	聊天频道消息文字颜色
+Guild message color	公会消息颜色
+Guild messages text color	公会消息文字颜色
+Ignore guild messages	忽略公会消息
+Ignore the guild messages	忽略公会消息
+Alliance message color	联盟消息颜色
+Alliance messages text color	联盟消息文字颜色
+Ignore alliance messages	忽略联盟消息
+Ignore the alliance messages	忽略联盟消息
+Dark nights	黑暗夜晚
+Nights is very dark	夜晚非常黑暗
+Colored lighting	彩色光照
+Light sources has exude colored lights	光源发出彩色光
+Reputation System	声望系统
+These settings affect the reputation system, which is Ultima Online's system for controlling antisocial behavior.	这些设置影响声望系统，即《网络创世纪》中用于控制反社会行为的系统。
+Reputation color options	声望颜色选项
+Innocent highlight color	无辜者高亮颜色
+Innocent characters color	无辜者角色颜色
+Friendly guilds highlight color	友好公会高亮颜色
+Friendly characters color	友好角色颜色
+Someone that can be attacked color	可攻击者颜色
+Someone characters color	可攻击角色颜色
+Criminal highlight color	罪犯高亮颜色
+Criminal characters color	罪犯角色颜色
+Enemy guildmembers color	敌对公会成员颜色
+Enemy characters color	敌对角色颜色
+Murderer highlight color	杀人者高亮颜色
+Murderer characters color	杀人者角色颜色
+Invulnerable highlight color	无敌者高亮颜色
+Invulnerable characters color	无敌者角色颜色
+Always highlight characters by notoriety:	始终按声望高亮角色：
+Always highlight characters by notoriety	始终按声望高亮角色
+Open select notoriety gump for select the necessary notoriety for always highlight character	打开声望选择界面以选择始终高亮角色所需的声望
+Always highlight humoinds by notoriety	始终按声望高亮人形角色
+Monsters	怪物
+Always highlight monsters by notoriety	始终按声望高亮怪物
+Action filters	动作过滤器
+Query before performing criminal actions	执行犯罪行为前询问
+Query a criminal actions	询问犯罪行为
+Block war on pets	禁止攻击宠物宣战
+Block war on party	禁止对队伍宣战
+Block war on friendly	禁止对友好角色宣战
+Miscellaneous options.	杂项选项。
+Show names of approaching players	显示接近的玩家名字
+Show names of approaching new players	显示接近的新玩家名字
+corpses	尸体
+Show names of approaching new corpses	显示接近的新尸体名字
+Use English item names	使用英文物品名称
+Use English Item Names	使用英文物品名称
+Use circle of transparency	使用透明圆圈
+All static transparent	所有静态物体透明
+All static tiles (map/multi) must be transparent	所有静态图块（地图/多层）必须透明
+Use light draw mode for circle of transparency	对透明圆圈使用轻量绘制模式
+Set radius of transparency circle	设置透明圆圈半径
+Value for circle of transparency	透明圆圈数值
+Inform me when my skills improve this much (in tenths)	当我的技能提升达到此幅度时通知我（十分之一为单位）
+Skills increase/decrease information	技能提升/下降信息
+Inform me of increases in strength, dexterity, and intelligence.	当力量、敏捷和智力提升时通知我。
+Stats increase/decrease information	属性提升/下降信息
+Display all public houses contents	显示所有公共房屋内容
+Cache this many houses on client	在客户端缓存这么多房屋
+Cache size for custom houses	自定义房屋缓存大小
+Block dismount in war mode	战斗模式下禁止下马
+Open new corpses in range during combat	战斗时打开范围内的新尸体
+Lock moving/closing the paperdoll gump	锁定装备界面移动/关闭
+No one has invited you to be in a party.	没有人邀请你加入队伍。
+You are not in a party.	你不在队伍中。
+Profile name	配置文件名称
+This is current used profile	这是当前使用的配置文件
+Use this profile	使用此配置文件
+Cancel changes	取消更改
+Remove this profile	删除此配置文件
+New profile	新建配置文件
+Create new blank profile	创建新的空白配置文件
+Dupe from sel.	从所选复制
+Dupe profile based on selected profile settings	基于所选配置文件设置复制配置
+Save current	保存当前
+Save current profile	保存当前配置文件
+Import from old	从旧版导入
+Import profile from old-style (UO Desktop) profile folder	从旧式（UO Desktop）配置文件夹导入配置
+Profile imported!	配置文件已导入！
+No Data	无数据
+Lock moving/closing the property gump	锁定属性界面移动/关闭
